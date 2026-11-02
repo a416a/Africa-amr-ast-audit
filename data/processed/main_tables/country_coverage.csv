@@ -1,0 +1,79 @@
+dataset,table_version,country,total_records,ast_populated,ast_numerator,ast_denominator,ast_pct,amr_core_populated,amr_core_numerator,amr_core_denominator,amr_core_pct,ast_and_amr_core_overlap,overlap_numerator,overlap_denominator,overlap_pct
+ecoli_shigella,main_9oct,Algeria,129,25,25,129,19.38,125,125,129,96.9,25,25,129,19.38
+ecoli_shigella,main_9oct,Angola,2,0,0,2,0.0,2,2,2,100.0,0,0,2,0.0
+ecoli_shigella,main_9oct,Benin,51,0,0,51,0.0,51,51,51,100.0,0,0,51,0.0
+ecoli_shigella,main_9oct,Botswana,650,1,1,650,0.15,650,650,650,100.0,1,1,650,0.15
+ecoli_shigella,main_9oct,Burkina Faso,83,0,0,83,0.0,78,78,83,93.98,0,0,83,0.0
+ecoli_shigella,main_9oct,Burundi,18,0,0,18,0.0,18,18,18,100.0,0,0,18,0.0
+ecoli_shigella,main_9oct,Cameroon,152,0,0,152,0.0,151,151,152,99.34,0,0,152,0.0
+ecoli_shigella,main_9oct,Central African Republic,158,0,0,158,0.0,158,158,158,100.0,0,0,158,0.0
+ecoli_shigella,main_9oct,Congo,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,main_9oct,Cote d'Ivoire,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,main_9oct,Democratic Republic of the Congo,30,0,0,30,0.0,30,30,30,100.0,0,0,30,0.0
+ecoli_shigella,main_9oct,Djibouti,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,main_9oct,Egypt,476,5,5,476,1.05,459,459,476,96.43,5,5,476,1.05
+ecoli_shigella,main_9oct,Eswatini,15,0,0,15,0.0,12,12,15,80.0,0,0,15,0.0
+ecoli_shigella,main_9oct,Ethiopia,939,0,0,939,0.0,767,767,939,81.68,0,0,939,0.0
+ecoli_shigella,main_9oct,Gabon,10,0,0,10,0.0,2,2,10,20.0,0,0,10,0.0
+ecoli_shigella,main_9oct,Gambia,676,0,0,676,0.0,562,562,676,83.14,0,0,676,0.0
+ecoli_shigella,main_9oct,Ghana,626,0,0,626,0.0,554,554,626,88.5,0,0,626,0.0
+ecoli_shigella,main_9oct,Guinea,50,0,0,50,0.0,48,48,50,96.0,0,0,50,0.0
+ecoli_shigella,main_9oct,Guinea-Bissau,27,0,0,27,0.0,19,19,27,70.37,0,0,27,0.0
+ecoli_shigella,main_9oct,Kenya,4544,0,0,4544,0.0,3794,3794,4544,83.49,0,0,4544,0.0
+ecoli_shigella,main_9oct,Liberia,1,0,0,1,0.0,0,0,1,0.0,0,0,1,0.0
+ecoli_shigella,main_9oct,Libya,5,0,0,5,0.0,5,5,5,100.0,0,0,5,0.0
+ecoli_shigella,main_9oct,Madagascar,1052,0,0,1052,0.0,1049,1049,1052,99.71,0,0,1052,0.0
+ecoli_shigella,main_9oct,Malawi,5323,0,0,5323,0.0,5287,5287,5323,99.32,0,0,5323,0.0
+ecoli_shigella,main_9oct,Mali,349,0,0,349,0.0,329,329,349,94.27,0,0,349,0.0
+ecoli_shigella,main_9oct,Mauritius,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,main_9oct,Mayotte,36,0,0,36,0.0,36,36,36,100.0,0,0,36,0.0
+ecoli_shigella,main_9oct,Morocco,80,0,0,80,0.0,75,75,80,93.75,0,0,80,0.0
+ecoli_shigella,main_9oct,Mozambique,358,0,0,358,0.0,283,283,358,79.05,0,0,358,0.0
+ecoli_shigella,main_9oct,Namibia,19,0,0,19,0.0,9,9,19,47.37,0,0,19,0.0
+ecoli_shigella,main_9oct,Niger,324,0,0,324,0.0,324,324,324,100.0,0,0,324,0.0
+ecoli_shigella,main_9oct,Nigeria,997,7,7,997,0.7,916,916,997,91.88,6,6,997,0.6
+ecoli_shigella,main_9oct,Reunion,93,0,0,93,0.0,93,93,93,100.0,0,0,93,0.0
+ecoli_shigella,main_9oct,Rwanda,204,0,0,204,0.0,203,203,204,99.51,0,0,204,0.0
+ecoli_shigella,main_9oct,Sao Tome and Principe,108,0,0,108,0.0,108,108,108,100.0,0,0,108,0.0
+ecoli_shigella,main_9oct,Senegal,240,0,0,240,0.0,238,238,240,99.17,0,0,240,0.0
+ecoli_shigella,main_9oct,Somalia,4,0,0,4,0.0,3,3,4,75.0,0,0,4,0.0
+ecoli_shigella,main_9oct,South Africa,1843,2,2,1843,0.11,1602,1602,1843,86.92,1,1,1843,0.05
+ecoli_shigella,main_9oct,South Sudan,7,0,0,7,0.0,7,7,7,100.0,0,0,7,0.0
+ecoli_shigella,main_9oct,Sudan,19,0,0,19,0.0,18,18,19,94.74,0,0,19,0.0
+ecoli_shigella,main_9oct,Tanzania,1816,0,0,1816,0.0,1435,1435,1816,79.02,0,0,1816,0.0
+ecoli_shigella,main_9oct,Togo,155,0,0,155,0.0,127,127,155,81.94,0,0,155,0.0
+ecoli_shigella,main_9oct,Tunisia,208,3,3,208,1.44,208,208,208,100.0,3,3,208,1.44
+ecoli_shigella,main_9oct,Uganda,877,0,0,877,0.0,827,827,877,94.3,0,0,877,0.0
+ecoli_shigella,main_9oct,Zambia,225,36,36,225,16.0,216,216,225,96.0,36,36,225,16.0
+ecoli_shigella,main_9oct,Zimbabwe,107,0,0,107,0.0,93,93,107,86.92,0,0,107,0.0
+klebsiella,main_9oct,Algeria,77,0,0,77,0.0,77,77,77,100.0,0,0,77,0.0
+klebsiella,main_9oct,Benin,14,0,0,14,0.0,14,14,14,100.0,0,0,14,0.0
+klebsiella,main_9oct,Botswana,478,0,0,478,0.0,478,478,478,100.0,0,0,478,0.0
+klebsiella,main_9oct,Burkina Faso,17,0,0,17,0.0,17,17,17,100.0,0,0,17,0.0
+klebsiella,main_9oct,Cameroon,75,0,0,75,0.0,75,75,75,100.0,0,0,75,0.0
+klebsiella,main_9oct,Central African Republic,16,0,0,16,0.0,16,16,16,100.0,0,0,16,0.0
+klebsiella,main_9oct,Egypt,448,27,27,448,6.03,448,448,448,100.0,27,27,448,6.03
+klebsiella,main_9oct,Ethiopia,639,0,0,639,0.0,639,639,639,100.0,0,0,639,0.0
+klebsiella,main_9oct,Gambia,39,0,0,39,0.0,39,39,39,100.0,0,0,39,0.0
+klebsiella,main_9oct,Ghana,633,0,0,633,0.0,633,633,633,100.0,0,0,633,0.0
+klebsiella,main_9oct,Guinea,3,0,0,3,0.0,3,3,3,100.0,0,0,3,0.0
+klebsiella,main_9oct,Kenya,1086,7,7,1086,0.64,1086,1086,1086,100.0,7,7,1086,0.64
+klebsiella,main_9oct,Libya,24,0,0,24,0.0,24,24,24,100.0,0,0,24,0.0
+klebsiella,main_9oct,Madagascar,320,0,0,320,0.0,320,320,320,100.0,0,0,320,0.0
+klebsiella,main_9oct,Malawi,1929,0,0,1929,0.0,1929,1929,1929,100.0,0,0,1929,0.0
+klebsiella,main_9oct,Mali,31,0,0,31,0.0,31,31,31,100.0,0,0,31,0.0
+klebsiella,main_9oct,Morocco,62,0,0,62,0.0,62,62,62,100.0,0,0,62,0.0
+klebsiella,main_9oct,Mozambique,24,0,0,24,0.0,24,24,24,100.0,0,0,24,0.0
+klebsiella,main_9oct,Namibia,10,0,0,10,0.0,10,10,10,100.0,0,0,10,0.0
+klebsiella,main_9oct,Niger,9,0,0,9,0.0,9,9,9,100.0,0,0,9,0.0
+klebsiella,main_9oct,Nigeria,703,57,57,703,8.11,703,703,703,100.0,57,57,703,8.11
+klebsiella,main_9oct,Reunion,5,0,0,5,0.0,5,5,5,100.0,0,0,5,0.0
+klebsiella,main_9oct,Rwanda,26,0,0,26,0.0,26,26,26,100.0,0,0,26,0.0
+klebsiella,main_9oct,Senegal,263,0,0,263,0.0,263,263,263,100.0,0,0,263,0.0
+klebsiella,main_9oct,South Africa,2558,14,14,2558,0.55,2558,2558,2558,100.0,14,14,2558,0.55
+klebsiella,main_9oct,Sudan,22,0,0,22,0.0,22,22,22,100.0,0,0,22,0.0
+klebsiella,main_9oct,Tanzania,578,0,0,578,0.0,578,578,578,100.0,0,0,578,0.0
+klebsiella,main_9oct,Togo,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+klebsiella,main_9oct,Tunisia,529,96,96,529,18.15,529,529,529,100.0,96,96,529,18.15
+klebsiella,main_9oct,Uganda,374,0,0,374,0.0,374,374,374,100.0,0,0,374,0.0
+klebsiella,main_9oct,Zambia,250,39,39,250,15.6,250,250,250,100.0,39,39,250,15.6

@@ -1,0 +1,14 @@
+bioproject_acc,setting_countries,selection_group,ecoli_shigella_records,klebsiella_records,combined_records,ecoli_shigella_ast,klebsiella_ast,combined_ast,ncbi_ast_dimension,literature_ast_dimension,key_citations
+PRJNA1322038,"Multi-country (Zambia, Egypt, Nigeria, South Africa, Tunisia)",Top 4 AST-contributing,47,80,127,47,80,127,Yes (100% in NCBI),Per-isolate MICs/AST reported in paper/preprint,"Duarte et al., 2026 (preprint)"
+PRJNA1160997,Tunisia,Top 4 AST-contributing,0,96,96,0,96,96,Yes (100% in NCBI),Summary percentages only in paper,"Menif et al., 2026"
+PRJNA1242317,Algeria,Top 4 AST-contributing,25,0,25,25,0,25,Yes (100% in NCBI),No linked paper found,None
+PRJNA1156689,Nigeria (CAMRA),Top 4 AST-contributing,6,109,115,2,44,46,Partial (40.0% in NCBI: 46/115),No linked paper found,None
+PRJNA351846,Nigeria (JCVI),Exploratory 0-AST in NCBI,0,93,93,0,0,0,No (0% in NCBI),Per-isolate MICs/AST reported in paper/preprint,"Brinkac et al., 2019 (7 isolates)"
+PRJEB37378,Malawi (DRUM),Top 5 largest E. coli/Shigella,2920,1134,4054,0,0,0,No (0% in NCBI),No per-isolate AST (ESBL screening only),"Cocker et al., 2023; O'Ferrall et al., 2026; Rigby et al., 2025"
+PRJEB32607,Kenya (Nairobi),Top 5 largest E. coli/Shigella,1640,0,1640,0,0,0,No (0% in NCBI),Earlier study AST papers exist; isolate overlap not testable,"Muloi et al., 2022a, 2022b; Hassell et al., 2019"
+PRJNA1274034,Multi-country (neonatal sepsis),Exploratory 0-AST in NCBI,131,292,423,0,0,0,No (0% in NCBI),Genomic paper without phenotypic AST,"Odih et al., 2026; Stanton et al., 2026"
+PRJNA962904,"Kenya, Botswana (CDC)",Top 5 largest E. coli/Shigella,1958,511,2469,0,0,0,No (0% in NCBI),No paper cites accession (programme papers unlinked),None citing accession
+PRJEB64290,Malawi,Top 5 largest E. coli/Shigella,1135,0,1135,0,0,0,No (0% in NCBI),No linked paper found,None
+PRJEB65965,"Malawi, Uganda, South Africa, etc.",Top 5 largest E. coli/Shigella,866,708,1574,0,0,0,No (0% in NCBI),No linked paper found,None
+PRJEB98550,Tunisia (LSHTM),Exploratory 0-AST in NCBI,0,280,280,0,0,0,No (0% in NCBI),No linked paper found,None
+PRJNA508509,Egypt (JCVI),Exploratory 0-AST in NCBI,22,29,51,0,0,0,No (0% in NCBI),No linked paper found,None

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+scratch/
+data/raw/*.tsv
+data/processed/*_africa_metadata.tsv
+data/processed/*_dedup.tsv
+docs/working_notes/
+*.log
+.env

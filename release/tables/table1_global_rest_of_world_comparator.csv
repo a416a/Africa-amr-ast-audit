@@ -1,0 +1,16 @@
+dataset,organism_group,geographic_group_key,geographic_group_label,ast_numerator,total_denominator,ast_Zero_records,ast_pct,wilson_95ci_low,wilson_95ci_high,ast_formatted_with_wilson_95ci,share_of_global_records_pct,share_of_global_ast_records_pct
+ecoli_shigella,E. coli / Shigella,Africa,Africa (47 E. coli / 31 Klebsiella country/territory labels),79,23090,23011,0.34,0.27,0.43,"0.34% (79/23,090) [0.27-0.43%]",3.92,0.71
+ecoli_shigella,E. coli / Shigella,Rest_of_World_Non_Africa,Rest of World — Non-Africa (explicit non-African geo_loc_name),10831,488273,477442,2.22,2.18,2.26,"2.22% (10,831/488,273) [2.18-2.26%]",82.95,98.0
+ecoli_shigella,E. coli / Shigella,Rest_of_World_Uncertain_Location,"Rest of World — Uncertain / Missing Location (NULL, not collected, missing)",142,77237,77095,0.18,0.16,0.22,"0.18% (142/77,237) [0.16-0.22%]",13.12,1.28
+ecoli_shigella,E. coli / Shigella,Rest_of_World_Pooled,Rest of World — Pooled (Non-Africa + Uncertain/Missing Location),10973,565510,554537,1.94,1.9,1.98,"1.94% (10,973/565,510) [1.90-1.98%]",96.08,99.29
+ecoli_shigella,E. coli / Shigella,Global,Global Total (All records in NCBI Pathogen Detection snapshot),11052,588600,577548,1.88,1.84,1.91,"1.88% (11,052/588,600) [1.84-1.91%]",100.0,100.0
+klebsiella,Klebsiella spp.,Africa,Africa (47 E. coli / 31 Klebsiella country/territory labels),240,11243,11003,2.13,1.88,2.42,"2.13% (240/11,243) [1.88-2.42%]",6.34,9.11
+klebsiella,Klebsiella spp.,Rest_of_World_Non_Africa,Rest of World — Non-Africa (explicit non-African geo_loc_name),2142,147476,145334,1.45,1.39,1.51,"1.45% (2,142/147,476) [1.39-1.51%]",83.21,81.32
+klebsiella,Klebsiella spp.,Rest_of_World_Uncertain_Location,"Rest of World — Uncertain / Missing Location (NULL, not collected, missing)",252,18513,18261,1.36,1.2,1.54,"1.36% (252/18,513) [1.20-1.54%]",10.45,9.57
+klebsiella,Klebsiella spp.,Rest_of_World_Pooled,Rest of World — Pooled (Non-Africa + Uncertain/Missing Location),2394,165989,163595,1.44,1.39,1.5,"1.44% (2,394/165,989) [1.39-1.50%]",93.66,90.89
+klebsiella,Klebsiella spp.,Global,Global Total (All records in NCBI Pathogen Detection snapshot),2634,177232,174598,1.49,1.43,1.54,"1.49% (2,634/177,232) [1.43-1.54%]",100.0,100.0
+combined,Combined (E. coli/Shigella + Klebsiella),Africa,Africa (47 E. coli / 31 Klebsiella country/territory labels),319,34333,34014,0.93,0.83,1.04,"0.93% (319/34,333) [0.83-1.04%]",4.48,2.33
+combined,Combined (E. coli/Shigella + Klebsiella),Rest_of_World_Non_Africa,Rest of World — Non-Africa (explicit non-African geo_loc_name),12973,635749,622776,2.04,2.01,2.08,"2.04% (12,973/635,749) [2.01-2.08%]",83.01,94.79
+combined,Combined (E. coli/Shigella + Klebsiella),Rest_of_World_Uncertain_Location,"Rest of World — Uncertain / Missing Location (NULL, not collected, missing)",394,95750,95356,0.41,0.37,0.45,"0.41% (394/95,750) [0.37-0.45%]",12.5,2.88
+combined,Combined (E. coli/Shigella + Klebsiella),Rest_of_World_Pooled,Rest of World — Pooled (Non-Africa + Uncertain/Missing Location),13367,731499,718132,1.83,1.8,1.86,"1.83% (13,367/731,499) [1.80-1.86%]",95.52,97.67
+combined,Combined (E. coli/Shigella + Klebsiella),Global,Global Total (All records in NCBI Pathogen Detection snapshot),13686,765832,752146,1.79,1.76,1.82,"1.79% (13,686/765,832) [1.76-1.82%]",100.0,100.0

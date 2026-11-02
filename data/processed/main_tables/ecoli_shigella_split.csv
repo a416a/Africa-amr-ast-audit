@@ -1,0 +1,8 @@
+table_version,level,name,record_count,numerator,denominator,pct,ast_populated,ast_numerator,ast_denominator,ast_pct
+main_9oct,genus,Escherichia coli,21945,21945,23090,95.04,79,79,21945,0.36
+main_9oct,genus,Shigella,1145,1145,23090,4.96,0,0,1145,0.0
+main_9oct,species,Escherichia coli,21945,21945,23090,95.04,79,79,21945,0.36
+main_9oct,species,Shigella flexneri,564,564,23090,2.44,0,0,564,0.0
+main_9oct,species,Shigella sonnei,480,480,23090,2.08,0,0,480,0.0
+main_9oct,species,Shigella dysenteriae,55,55,23090,0.24,0,0,55,0.0
+main_9oct,species,Shigella boydii,46,46,23090,0.2,0,0,46,0.0

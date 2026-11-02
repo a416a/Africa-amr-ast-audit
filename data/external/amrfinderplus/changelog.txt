@@ -1,0 +1,274 @@
+----------------------------------------------------------------------
+Changes included in 2026-08-07.1
+----------------------------------------------------------------------
+
+Overview: 
+- New beta-lactamase families  blaACES, blaBAS, and blaGUA.
+- New blaEC alleles to cover blaEC that have distinct phenotypes when
+  expressed.
+- Curator review of start sites indicated a few incorrect start sites,
+  blaCMY-20 was removed with no full-length alternative; it will be resurrected
+  if one appears in GenBank. One tet(X3) was removed because it became
+  identical to the other reference. The blaCMY-221 reference was changed to one
+  with the correct start.
+- Point mutation curation for Enterococcus faecium rpsJ suggested changes in
+  subclass and a couple of new mutations.
+- GenBank reference accessions changed for blaCMH-17, blaLEN-174, and blaNDM-98
+  because of successor assemblies in GenBank.
+- Review of mrdA point mutations caused a reference change for Klebsiella
+  pneumoniae and a typo fixed to change mdrA to mrdA.
+- Point mutation curation led to adding Streptococcus pneumoniae pbps point
+  mutations and a few new point mutations in Pseudomonas aeruginosa, Klebsiella
+  pneumoniae and Clostridioides difficile, also refining subclasses where
+  needed.
+
+NOTE: The new blaEC alleles in the database mean the expected test results have
+changed slightly. Run ./test_amrfinder.sh without the '-n' option to have the test
+script download new expected results.
+
+Summary:
+   Total proteins: 9838
+        Core proteins: 8477
+        Plus proteins: 1357
+   AMR proteins: 8545
+   STRESS proteins: 259
+   VIRULENCE proteins: 1034
+   PubMed references: 5800
+   Point mutations: 1618
+   Point mutation reference sequences: 291
+   Point mutation organism groups: 
+       Acinetobacter_baumannii, Bordetella_pertussis, Burkholderia_cepacia,
+       Burkholderia_pseudomallei, Campylobacter, Citrobacter_freundii,
+       Clostridioides_difficile, Corynebacterium_diphtheriae, Enterobacter_asburiae,
+       Enterobacter_cloacae, Enterococcus_faecalis, Enterococcus_faecium,
+       Escherichia, Haemophilus_influenzae, Helicobacter_pylori, Klebsiella_oxytoca,
+       Klebsiella_pneumoniae, Neisseria_gonorrhoeae, Neisseria_meningitidis,
+       Pseudomonas_aeruginosa, Salmonella, Serratia_marcescens, Staphylococcus_aureus,
+       Staphylococcus_epidermidis, Staphylococcus_pseudintermedius, Streptococcus_agalactiae,
+       Streptococcus_pneumoniae, Streptococcus_pyogenes, Vibrio_cholerae,
+       Vibrio_parahaemolyticus, Vibrio_vulnificus
+   HMMs: 784
+
+Updates since release 2026-05-15.1:
+   Proteins added: 76
+       Core proteins added: 76
+       Plus proteins added: 0
+   AMR proteins added: 76
+   Alleles added: 80
+   PubMed references added: 35
+   PubMed references removed: 6
+   Point mutations added: 26
+   Proteins removed: 7
+       Core proteins removed: 7
+       Plus proteins removed: 0
+   Point mutations removed 1
+   Reference Gene Catalog entries changed: 14
+   Hierarchy nodes added: 4
+   Hierarchy nodes removed: 1
+   Hierarchy nodes changed: 1
+
+Added proteins
+    core AMR AMR
+        blaACES-1        NG_247357.1 WP_415016159.1     extended-spectrum class C beta-lactamase ACES-1
+        blaADC-409       NG_247358.1 WP_498365724.1     extended-spectrum class C beta-lactamase ADC-409
+        blaADC-410       NG_247359.1 WP_249497609.1     extended-spectrum class C beta-lactamase ADC-410
+        blaADC-411       NG_247360.1 WP_498365725.1     extended-spectrum class C beta-lactamase ADC-411
+        blaADC-412       NG_247361.1 WP_416655867.1     extended-spectrum class C beta-lactamase ADC-412
+        blaADC-413       NG_247362.1 WP_498365726.1     extended-spectrum class C beta-lactamase ADC-413
+        blaADC-414       NG_247363.1 WP_498365727.1     extended-spectrum class C beta-lactamase ADC-414
+        blaAIM-3         NG_247364.1 WP_498365728.1     subclass B3 metallo-beta-lactamase AIM-3
+        blaBAS-1         NG_247365.1 WP_498365729.1     extended-spectrum class A beta-lactamase BAS-1
+        blaEC-2          NG_247367.1 WP_498365730.1     cefipime hydrolyzing class C beta-lactamase EC-2
+        blaEC-23         NG_247368.1 WP_498365731.1     cefipime hydrolyzing class C beta-lactamase EC-23
+        blaEC-28         NG_247369.1 WP_498365732.1     cefipime hydrolyzing class C beta-lactamase EC-28
+        blaGES-71        NG_247370.1 WP_498365733.1     inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase GES-71
+        blaGUA-1         NG_247371.1 WP_410045533.1     extended-spectrum class A beta-lactamase GUA-1
+        blaKPC-300       NG_247372.1 WP_498365734.1     carbapenem-hydrolyzing class A beta-lactamase KPC-300
+        blaKPC-301       NG_247373.1 WP_496644883.1     inhibitor-resistant class A beta-lactamase KPC-301
+        blaNDM-99        NG_247376.1 WP_498365735.1     subclass B1 metallo-beta-lactamase NDM-99
+        blaOCH-16        NG_247377.1 WP_121986384.1     extended-spectrum class C beta-lactamase OCH-16
+        blaOXA-1452      NG_247378.1 WP_498365736.1     OXA-48 family class D beta-lactamase OXA-1452
+        blaOXA-1453      NG_247379.1 WP_498365737.1     OXA-10 family class D beta-lactamase OXA-1453
+        blaOXA-1454      NG_247380.1 WP_498365738.1     OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-1454
+        blaOXA-1455      NG_247381.1 WP_310671085.1     OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-1455
+        blaOXA-1456      NG_247382.1 WP_498365739.1     OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-1456
+        blaOXA-1457      NG_247383.1 WP_498365740.1     OXA-2 family class D beta-lactamase OXA-1457
+        blaOXA-1458      NG_247384.1 WP_105713786.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1458
+        blaOXA-1459      NG_247385.1 WP_151803311.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1459
+        blaOXA-1460      NG_247386.1 WP_151956282.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1460
+        blaOXA-1461      NG_247387.1 WP_166781689.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1461
+        blaOXA-1462      NG_247388.1 WP_209827742.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1462
+        blaOXA-1463      NG_247389.1 WP_244014351.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1463
+        blaOXA-1464      NG_247390.1 WP_262087276.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1464
+        blaOXA-1465      NG_247391.1 WP_262782643.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1465
+        blaOXA-1466      NG_247392.1 WP_303576557.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1466
+        blaOXA-1467      NG_247393.1 WP_314336307.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1467
+        blaOXA-1468      NG_247394.1 WP_315074738.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1468
+        blaOXA-1469      NG_247395.1 WP_327857867.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1469
+        blaOXA-1470      NG_247396.1 WP_419279547.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1470
+        blaOXA-1471      NG_247397.1 WP_419302631.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1471
+        blaOXA-1472      NG_247398.1 WP_419306786.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1472
+        blaOXA-1473      NG_247399.1 WP_419309406.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1473
+        blaOXA-1474      NG_247400.1 WP_419330326.1     OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-1474
+        blaOXA-1476      NG_247401.1 WP_498365741.1     OXA-24 family carbapenem-hydrolyzing class D beta-lactamase OXA-1476
+        blaOXA-1477      NG_247402.1 WP_480001394.1     OXA-48 family class D beta-lactamase OXA-1477
+        blaOXY-1-20      NG_247403.1 WP_221691085.1     extended-spectrum class A beta-lactamase OXY-1-20
+        blaOXY-1-21      NG_247404.1 WP_224260042.1     extended-spectrum class A beta-lactamase OXY-1-21
+        blaOXY-1-22      NG_247405.1 WP_265836872.1     extended-spectrum class A beta-lactamase OXY-1-22
+        blaOXY-1-23      NG_247406.1 WP_421022129.1     extended-spectrum class A beta-lactamase OXY-1-23
+        blaOXY-1-24      NG_247407.1 WP_421016051.1     extended-spectrum class A beta-lactamase OXY-1-24
+        blaOXY-2-29      NG_247408.1 WP_498365742.1     extended-spectrum class A beta-lactamase OXY-2-29
+        blaOXY-2-31      NG_247409.1 WP_498365743.1     extended-spectrum class A beta-lactamase OXY-2-31
+        blaOXY-2-32      NG_247410.1 WP_265776948.1     extended-spectrum class A beta-lactamase OXY-2-32
+        blaOXY-2-33      NG_247411.1 WP_265810187.1     extended-spectrum class A beta-lactamase OXY-2-33
+        blaOXY-2-34      NG_247412.1 WP_265811148.1     extended-spectrum class A beta-lactamase OXY-2-34
+        blaOXY-2-35      NG_247413.1 WP_233682614.1     extended-spectrum class A beta-lactamase OXY-2-35
+        blaOXY-2-36      NG_247414.1 WP_498365744.1     extended-spectrum class A beta-lactamase OXY-2-36
+        blaOXY-5-15      NG_245100.1 WP_430702249.1     extended-spectrum class A beta-lactamase OXY-5-15
+        blaPDC-718       NG_247416.1 WP_498365745.1     class C beta-lactamase PDC-718
+        blaPDC-719       NG_247417.1 WP_498365746.1     class C beta-lactamase PDC-719
+        blaPDC-721       NG_247418.1 WP_498365747.1     class C beta-lactamase PDC-721
+        blaPDC-722       NG_247419.1 WP_498365748.1     class C beta-lactamase PDC-722
+        blaPDC-723       NG_247420.1 WP_498365749.1     class C beta-lactamase PDC-723
+        blaSHV-257       NG_247421.1 WP_498365750.1     class A beta-lactamase SHV-257
+        blaTEM-273       NG_247422.1 WP_498365751.1     class A beta-lactamase TEM-273
+        blaTEM-274       NG_247423.1 WP_498365752.1     class A beta-lactamase TEM-274
+        blaTEM-275       NG_247424.1 WP_498365753.1     class A beta-lactamase TEM-275
+        blaTEM-276       NG_247425.1 WP_498365754.1     class A beta-lactamase TEM-276
+        blaTEM-277       NG_247426.1 WP_498365755.1     class A beta-lactamase TEM-277
+        blaTEM-278       NG_247427.1 WP_498365756.1     class A beta-lactamase TEM-278
+        blaTEM-279       NG_247428.1 WP_498365757.1     class A beta-lactamase TEM-279
+        blaTEM-280       NG_247429.1 WP_498365758.1     class A beta-lactamase TEM-280
+        blaTEM-281       NG_247430.1 WP_498365759.1     class A beta-lactamase TEM-281
+        blaTEM-282       NG_247431.1 WP_498365760.1     class A beta-lactamase TEM-282
+        blaVEB-41        NG_247432.1 WP_494372644.1     extended-spectrum class A beta-lactamase VEB-41
+        blaVIM-98        NG_247433.1 WP_498365761.1     subclass B1 metallo-beta-lactamase VIM-98
+        mcr-3.43         NG_247434.1 WP_436539204.1     phosphoethanolamine--lipid A transferase MCR-3.43
+        qnrS16           NG_247435.1 WP_498365762.1     quinolone resistance pentapeptide repeat protein QnrS16
+Added point mutations
+    core AMR POINT
+        ftsI_A413V       Klebsiella_pneumoniae CEFTAZIDIME-AVIBACTAM 
+        mrdA_A329G       Escherichia CARBAPENEM         
+        mrdA_A388S       Escherichia CARBAPENEM         
+        mrdA_D354A       Klebsiella_pneumoniae CEFTAZIDIME-AVIBACTAM 
+        mrdA_M574I       Escherichia CARBAPENEM         
+        mrdA_M574L       Escherichia CARBAPENEM         
+        mrdA_T331P       Escherichia CARBAPENEM         
+        mrdA_T390P       Escherichia CARBAPENEM         
+        mrdA_T529N       Klebsiella_pneumoniae CEFTAZIDIME-AVIBACTAM 
+        oprD_D61TfsTer33 Pseudomonas_aeruginosa CARBAPENEM 
+        pbp1a_N609D      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp1a_S575T      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp1a_T371S      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2b_E476G      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2b_T446A      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2b_T489A      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_I371T      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_L546V      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_M339T      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_M400T      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_N514H      Streptococcus_pneumoniae BETA-LACTAM 
+        pbp2x_N605T      Streptococcus_pneumoniae BETA-LACTAM 
+        pbpA_V516M       Pseudomonas_aeruginosa CEFEPIME-ZIDEBACTAM 
+        rpoC_R89K        Clostridioides_difficile FIDAXOMICIN 
+        rpsJ_I52del      Enterococcus_faecium TIGECYCLINE 
+        rpsJ_Y58H        Enterococcus_faecium TIGECYCLINE 
+Removed proteins
+    core AMR AMR
+        tet(X3)          NG_065853.1 WP_024160783.1     tetracycline-inactivating monooxygenase Tet(X3)
+        blaCMY-20        NG_048815.1 WP_063859827.1     class C beta-lactamase CMY-20
+Removed point mutations
+    core AMR POINT
+        mdrA_D354A       Klebsiella_pneumoniae CEFTAZIDIME-AVIBACTAM 
+Changed reference gene catalog records
+    blaCMH-17 WP_050859785.1
+        genbank_protein_accession: HCM9257039.1 -> HJH7432719.1
+        genbank_nucleotide_accession: DAJEDZ010000031.1 -> DAJEDZ020000031.1
+    blaCMY-221
+        refseq_protein_accession: WP_420354082.1 -> WP_498034381.1
+        refseq_nucleotide_accession: NG_244499.1 -> NG_244499.2
+        curated_refseq_start: No -> Yes
+        genbank_protein_accession: HBN2659835.1 -> <empty>
+        genbank_start: 13723 -> 13720
+        refseq_stop: 1231 -> 1234
+        pubmed_reference: 30247546 -> <empty>
+    blaKPC-160 WEG44274.1                                
+        product_name:    carbapenem-hydrolyzing class A beta-lactamase KPC-160 -> inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase KPC-160 
+        subclass:        CARBAPENEM -> CARBAPENEM/CEFIDEROCOL 
+    blaLEN-174 WP_430689820.1
+        genbank_protein_accession: HBQ6253625.1 -> HJH5510483.1
+        genbank_nucleotide_accession: DAFVFK010000124.1 -> DAFVFK020000123.1
+    blaNDM-98 WP_410033448.1
+        genbank_protein_accession: EQI8120785.1 -> MIB0596491.1
+        genbank_nucleotide_accession: ACDAHI010000057.1 -> ACDAHI020000002.1
+        genbank_strand: + -> -
+        genbank_start: 495 -> 16227
+        genbank_stop: 1307 -> 17039
+    blaOCH-10 SME85996.1                                
+        allele:          <empty> -> blaOCH-10           
+        hierarchy_node:  blaOCH -> blaOCH-10            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-10 
+    blaOCH-11 SME85995.1                                
+        allele:          <empty> -> blaOCH-11           
+        hierarchy_node:  blaOCH -> blaOCH-11            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-11 
+    blaOCH-12 SME85997.1                                
+        allele:          <empty> -> blaOCH-12           
+        hierarchy_node:  blaOCH -> blaOCH-12            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-12 
+    blaOCH-13 SME85998.1                                
+        allele:          <empty> -> blaOCH-13           
+        hierarchy_node:  blaOCH -> blaOCH-13            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-13 
+    blaOCH-14 SME85999.1                                
+        allele:          <empty> -> blaOCH-14           
+        hierarchy_node:  blaOCH -> blaOCH-14            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-14 
+    blaOCH-15 SME86000.1                                
+        allele:          <empty> -> blaOCH-15           
+        hierarchy_node:  blaOCH -> blaOCH-15            
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-15 
+    blaOCH-9 CAC17149.1                                
+        allele:          <empty> -> blaOCH-9            
+        hierarchy_node:  blaOCH -> blaOCH-9             
+        product_name:    OCH family extended-spectrum class C beta-lactamase -> extended-spectrum class C beta-lactamase OCH-9 
+    blaOXA-244 AGC60012.1                                
+        pubmed_reference: 23034714 -> 23034714,42053451  
+    blaOXA-484 ALI16502.1                                
+        pubmed_reference: 39320334 -> 39320334,42053451  
+    mcr-12.1 XFF02116.1                                
+        pubmed_reference: <empty> -> 42457706            
+    ompK36_D135DGD WP_002913005.1                                
+        pubmed_reference: 30875398,31477712 -> 30875398,31477712,42003578 
+    rpsJ_ATH54ETR WP_002290443.1                                
+        class:           LIPOPEPTIDE -> TETRACYCLINE    
+        subclass:        DAPTOMYCIN -> TIGECYCLINE      
+    rpsJ_IRATH52del WP_002290443.1                                
+        class:           LIPOPEPTIDE -> TETRACYCLINE    
+        subclass:        DAPTOMYCIN -> TIGECYCLINE      
+    tet(X3)  WP_024160783.1
+        refseq_nucleotide_accession: NG_065853.1 -> NG_048307.2
+        curated_refseq_start: No -> Yes
+        genbank_protein_accession: QBQ85438.1 -> <empty>
+        refseq_nucleotide_accession: MK134375.1 -> FJ012881.1
+        genbank_start: 6174 -> 40464
+        genbank_stop: 7340 -> 41630
+
+
+Hierarchy nodes Added
+    core AMR AMR
+        blaACES          blaACES NF058748.1             ACES family extended-spectrum class C beta-lactamase
+        blaBAS           blaBAS NF058701.1              BAS family extended-spectrum class A beta-lactamase
+        blaGUA           blaGUA NF058698.1              GUA family extended-spectrum class A beta-lactamase
+    non-reported AMR AMR
+        AMR-SUSCEPTIBLE                                 Families implicated in adaptive resistance by mutation
+Hierarchy nodes Removed
+    non-reported AMR AMR
+        AMR-SUSCEPTIBLE1                                Families implicated in adaptive resistance by mutation
+Changed Hierarchy Nodes
+    pbp              penicillin-binding protein     
+        parent_node_id:  AMR-SUSCEPTIBLE1 -> AMR-SUSCEPTIBLE 
+
+
+Change logs for previous releases are in:
+https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/latest/changelogs/

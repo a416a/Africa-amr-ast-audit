@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1100.060637pt" height="443.840134pt" viewBox="0 0 1100.060637 443.840134" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-02T10:23:38.786100</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Africa AMR AST Audit Pipeline</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 443.840134 
+L 1100.060637 443.840134 
+L 1100.060637 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 133.100637 395.875458 
+L 1092.860637 395.875458 
+L 1092.860637 41.059458 
+L 133.100637 41.059458 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 138.58498 155.783298 
+L 264.724865 155.783298 
+Q 267.467037 155.783298 267.467037 153.417858 
+L 267.467037 46.973058 
+Q 267.467037 44.607618 264.724865 44.607618 
+L 138.58498 44.607618 
+Q 135.842808 44.607618 135.842808 46.973058 
+L 135.842808 153.417858 
+Q 135.842808 155.783298 138.58498 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #d1fae5; stroke: #009e73; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 275.693551 155.783298 
+L 401.833437 155.783298 
+Q 404.575608 155.783298 404.575608 153.417858 
+L 404.575608 46.973058 
+Q 404.575608 44.607618 401.833437 44.607618 
+L 275.693551 44.607618 
+Q 272.95138 44.607618 272.95138 46.973058 
+L 272.95138 153.417858 
+Q 272.95138 155.783298 275.693551 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #d1fae5; stroke: #009e73; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 412.802122 155.783298 
+L 538.942008 155.783298 
+Q 541.68418 155.783298 541.68418 153.417858 
+L 541.68418 46.973058 
+Q 541.68418 44.607618 538.942008 44.607618 
+L 412.802122 44.607618 
+Q 410.059951 44.607618 410.059951 46.973058 
+L 410.059951 153.417858 
+Q 410.059951 155.783298 412.802122 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 549.910694 155.783298 
+L 676.05058 155.783298 
+Q 678.792751 155.783298 678.792751 153.417858 
+L 678.792751 46.973058 
+Q 678.792751 44.607618 676.05058 44.607618 
+L 549.910694 44.607618 
+Q 547.168522 44.607618 547.168522 46.973058 
+L 547.168522 153.417858 
+Q 547.168522 155.783298 549.910694 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 687.019265 155.783298 
+L 813.159151 155.783298 
+Q 815.901322 155.783298 815.901322 153.417858 
+L 815.901322 46.973058 
+Q 815.901322 44.607618 813.159151 44.607618 
+L 687.019265 44.607618 
+Q 684.277094 44.607618 684.277094 46.973058 
+L 684.277094 153.417858 
+Q 684.277094 155.783298 687.019265 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 824.127837 155.783298 
+L 950.267722 155.783298 
+Q 953.009894 155.783298 953.009894 153.417858 
+L 953.009894 46.973058 
+Q 953.009894 44.607618 950.267722 44.607618 
+L 824.127837 44.607618 
+Q 821.385665 44.607618 821.385665 46.973058 
+L 821.385665 153.417858 
+Q 821.385665 155.783298 824.127837 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 961.236408 155.783298 
+L 1087.376294 155.783298 
+Q 1090.118465 155.783298 1090.118465 153.417858 
+L 1090.118465 46.973058 
+Q 1090.118465 44.607618 1087.376294 44.607618 
+L 961.236408 44.607618 
+Q 958.494237 44.607618 958.494237 46.973058 
+L 958.494237 153.417858 
+Q 958.494237 155.783298 961.236408 155.783298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #dbeafe; stroke: #0072b2; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 138.58498 274.055298 
+L 264.724865 274.055298 
+Q 267.467037 274.055298 267.467037 271.689858 
+L 267.467037 165.245058 
+Q 267.467037 162.879618 264.724865 162.879618 
+L 138.58498 162.879618 
+Q 135.842808 162.879618 135.842808 165.245058 
+L 135.842808 271.689858 
+Q 135.842808 274.055298 138.58498 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 275.693551 274.055298 
+L 401.833437 274.055298 
+Q 404.575608 274.055298 404.575608 271.689858 
+L 404.575608 165.245058 
+Q 404.575608 162.879618 401.833437 162.879618 
+L 275.693551 162.879618 
+Q 272.95138 162.879618 272.95138 165.245058 
+L 272.95138 271.689858 
+Q 272.95138 274.055298 275.693551 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 412.802122 274.055298 
+L 538.942008 274.055298 
+Q 541.68418 274.055298 541.68418 271.689858 
+L 541.68418 165.245058 
+Q 541.68418 162.879618 538.942008 162.879618 
+L 412.802122 162.879618 
+Q 410.059951 162.879618 410.059951 165.245058 
+L 410.059951 271.689858 
+Q 410.059951 274.055298 412.802122 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 549.910694 274.055298 
+L 676.05058 274.055298 
+Q 678.792751 274.055298 678.792751 271.689858 
+L 678.792751 165.245058 
+Q 678.792751 162.879618 676.05058 162.879618 
+L 549.910694 162.879618 
+Q 547.168522 162.879618 547.168522 165.245058 
+L 547.168522 271.689858 
+Q 547.168522 274.055298 549.910694 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 687.019265 274.055298 
+L 813.159151 274.055298 
+Q 815.901322 274.055298 815.901322 271.689858 
+L 815.901322 165.245058 
+Q 815.901322 162.879618 813.159151 162.879618 
+L 687.019265 162.879618 
+Q 684.277094 162.879618 684.277094 165.245058 
+L 684.277094 271.689858 
+Q 684.277094 274.055298 687.019265 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 824.127837 274.055298 
+L 950.267722 274.055298 
+Q 953.009894 274.055298 953.009894 271.689858 
+L 953.009894 165.245058 
+Q 953.009894 162.879618 950.267722 162.879618 
+L 824.127837 162.879618 
+Q 821.385665 162.879618 821.385665 165.245058 
+L 821.385665 271.689858 
+Q 821.385665 274.055298 824.127837 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 961.236408 274.055298 
+L 1087.376294 274.055298 
+Q 1090.118465 274.055298 1090.118465 271.689858 
+L 1090.118465 165.245058 
+Q 1090.118465 162.879618 1087.376294 162.879618 
+L 961.236408 162.879618 
+Q 958.494237 162.879618 958.494237 165.245058 
+L 958.494237 271.689858 
+Q 958.494237 274.055298 961.236408 274.055298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #dbeafe; stroke: #0072b2; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 138.58498 392.327298 
+L 264.724865 392.327298 
+Q 267.467037 392.327298 267.467037 389.961858 
+L 267.467037 283.517058 
+Q 267.467037 281.151618 264.724865 281.151618 
+L 138.58498 281.151618 
+Q 135.842808 281.151618 135.842808 283.517058 
+L 135.842808 389.961858 
+Q 135.842808 392.327298 138.58498 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #fee2e2; stroke: #d55e00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 275.693551 392.327298 
+L 401.833437 392.327298 
+Q 404.575608 392.327298 404.575608 389.961858 
+L 404.575608 283.517058 
+Q 404.575608 281.151618 401.833437 281.151618 
+L 275.693551 281.151618 
+Q 272.95138 281.151618 272.95138 283.517058 
+L 272.95138 389.961858 
+Q 272.95138 392.327298 275.693551 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f9fafb; stroke: #d1d5db; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 412.802122 392.327298 
+L 538.942008 392.327298 
+Q 541.68418 392.327298 541.68418 389.961858 
+L 541.68418 283.517058 
+Q 541.68418 281.151618 538.942008 281.151618 
+L 412.802122 281.151618 
+Q 410.059951 281.151618 410.059951 283.517058 
+L 410.059951 389.961858 
+Q 410.059951 392.327298 412.802122 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #fef3c7; stroke: #e69f00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 549.910694 392.327298 
+L 676.05058 392.327298 
+Q 678.792751 392.327298 678.792751 389.961858 
+L 678.792751 283.517058 
+Q 678.792751 281.151618 676.05058 281.151618 
+L 549.910694 281.151618 
+Q 547.168522 281.151618 547.168522 283.517058 
+L 547.168522 389.961858 
+Q 547.168522 392.327298 549.910694 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #fef3c7; stroke: #e69f00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 687.019265 392.327298 
+L 813.159151 392.327298 
+Q 815.901322 392.327298 815.901322 389.961858 
+L 815.901322 283.517058 
+Q 815.901322 281.151618 813.159151 281.151618 
+L 687.019265 281.151618 
+Q 684.277094 281.151618 684.277094 283.517058 
+L 684.277094 389.961858 
+Q 684.277094 392.327298 687.019265 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #fef3c7; stroke: #e69f00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 824.127837 392.327298 
+L 950.267722 392.327298 
+Q 953.009894 392.327298 953.009894 389.961858 
+L 953.009894 283.517058 
+Q 953.009894 281.151618 950.267722 281.151618 
+L 824.127837 281.151618 
+Q 821.385665 281.151618 821.385665 283.517058 
+L 821.385665 389.961858 
+Q 821.385665 392.327298 824.127837 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #fef3c7; stroke: #e69f00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 961.236408 392.327298 
+L 1087.376294 392.327298 
+Q 1090.118465 392.327298 1090.118465 389.961858 
+L 1090.118465 283.517058 
+Q 1090.118465 281.151618 1087.376294 281.151618 
+L 961.236408 281.151618 
+Q 958.494237 281.151618 958.494237 283.517058 
+L 958.494237 389.961858 
+Q 958.494237 392.327298 961.236408 392.327298 
+z
+" clip-path="url(#p8ac84df278)" style="fill: #f3f4f6; stroke: #666666; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(159.915649 406.04018)">Per-Isolate MICs/AST</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(168.216946 415.073725)">in Paper/Preprint</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(305.706799 406.04018)">Summary AST %</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(312.012853 415.073887)">Only in Paper</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(438.669261 406.04018)">No Per-Isolate AST</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(430.522292 415.073725)">(ESBL Screening Only)</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(565.983184 406.04018)">Genomic Paper Without</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(581.316137 415.073725)">Phenotypic AST</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(714.267575 406.04018)">Earlier Study AST;</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(712.267794 415.073887)">Overlap Untestable</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(857.678959 406.04018)">No Paper Cites</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(866.43935 415.073725)">Accession</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(991.562203 406.04018)">No Linked Paper</text>
+      <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(1011.63264 415.073725)">Found</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-weight: 700; font-size: 9.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle" x="612.980637" y="434.57754" transform="rotate(-0 612.980637 434.57754)">Phenotypic AST Availability &amp; Format in Linked Literature (N = 13 Reviewed BioProjects; 12,082 Total Records)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(63.932012 330.694743)">No AST in NCBI</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(55.248887 340.272478)">(0/11,719 records;</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(58.199637 349.850384)">9/13 BioProjects)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(48.760262 212.422743)">Partial AST in NCBI</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(29.331512 222.000478)">(46/115 [40.0%] records;</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(58.199637 231.578384)">1/13 BioProjects)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(32.609512 94.150743)">Yes: 100% AST in NCBI</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(26.397262 103.728478)">(248/248 [100%] records;</text>
+      <text style="font-weight: 700; font-size: 8.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(58.199637 113.306384)">3/13 BioProjects)</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-weight: 700; font-size: 9.8px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; text-anchor: middle" x="14.334668" y="218.467458" transform="rotate(-90 14.334668 218.467458)">Phenotypic AST Availability in NCBI Pathogen Detection</text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(169.34436 90.304106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(165.437235 98.140575)">AST: 127/127 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(182.475922 105.976903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(150.962422 113.813231)">PRJNA1322038 (127/127 AST)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(306.452931 90.304106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(306.549681 98.140575)">AST: 96/96 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(319.584494 105.976903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(292.273431 113.813231)">PRJNA1160997 (96/96 AST)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(448.202722 98.026267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(457.502628 106.298095)">(0 records)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(585.311293 98.026267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(594.611199 106.298095)">(0 records)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(722.419864 98.026267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(731.719771 106.298095)">(0 records)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(859.528436 98.026267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(868.828342 106.298095)">(0 records)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(991.995789 90.304106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(992.092539 98.140575)">AST: 25/25 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(1005.127351 105.976903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(977.617726 113.813231)">PRJNA1242317 (25/25 AST)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(173.985579 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(183.285485 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(311.09415 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(320.394056 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(448.202722 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(457.502628 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(585.311293 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(594.611199 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(722.419864 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(731.719771 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(859.528436 216.298267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(868.828342 224.570095)">(0 records)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(991.995789 208.576106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(990.289164 216.412575)">AST: 46/115 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(1005.127351 224.248903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(976.012914 232.085231)">PRJNA1156689 (46/115 AST)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(169.34436 326.848106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(171.443047 334.684575)">AST: 0/93 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(182.475922 342.520903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(158.970172 350.357231)">PRJNA351846 (0/93 AST)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(311.09415 334.570267)">0/13 BioProjects</text>
+    <text style="font-size: 7.6px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #9ca3af" transform="translate(320.394056 342.842095)">(0 records)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(443.561503 326.848106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(440.65619 334.684575)">AST: 0/4,054 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(456.693065 342.520903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(430.383815 350.357231)">PRJEB37378 (0/4,054 AST)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(580.670074 326.848106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(580.766824 334.684575)">AST: 0/423 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(593.801637 342.520903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(566.292012 350.357231)">PRJNA1274034 (0/423 AST)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(717.778646 326.848106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(714.873333 334.684575)">AST: 0/1,640 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(730.910208 342.520903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(704.600958 350.357231)">PRJEB32607 (0/1,640 AST)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(854.887217 326.848106)">n = 1/13 BioProject</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(851.981905 334.684575)">AST: 0/2,469 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(868.01878 342.520903)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(839.50903 350.357231)">PRJNA962904 (0/2,469 AST)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(989.993851 315.093403)">n = 4/13 BioProjects</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(989.090476 322.929872)">AST: 0/3,040 records</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(1005.127351 330.7662)">----------------</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(978.818101 338.602528)">PRJEB64290 (0/1,135 AST)</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(978.818101 346.438997)">PRJEB65965 (0/1,574 AST)</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(981.820164 354.275466)">PRJEB98550 (0/280 AST)</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif; fill: #111827" transform="translate(981.621601 362.111935)">PRJNA508509 (0/51 AST)</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(300.948527 15.631274)">Figure 3. Two-Dimensional Linkage Matrix of 13 Reviewed African BioProjects: NCBI AST Status vs. Published Literature AST</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial', 'DejaVu Sans', 'Helvetica', sans-serif" transform="translate(347.194465 27.059458)">(4/13 AST-depositing BioProjects [294/363 AST records] vs. 9/13 0-AST BioProjects [0/11,719 AST records])</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8ac84df278">
+   <rect x="133.100637" y="41.059458" width="959.76" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

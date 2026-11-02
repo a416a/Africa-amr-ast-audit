@@ -1,0 +1,77 @@
+dataset,table_version,country,total_records,ast_populated,ast_numerator,ast_denominator,ast_pct,amr_core_populated,amr_core_numerator,amr_core_denominator,amr_core_pct,ast_and_amr_core_overlap,overlap_numerator,overlap_denominator,overlap_pct
+ecoli_shigella,supp_24aug,Algeria,81,25,25,81,30.86,81,81,81,100.0,25,25,81,30.86
+ecoli_shigella,supp_24aug,Angola,2,0,0,2,0.0,2,2,2,100.0,0,0,2,0.0
+ecoli_shigella,supp_24aug,Benin,37,0,0,37,0.0,37,37,37,100.0,0,0,37,0.0
+ecoli_shigella,supp_24aug,Botswana,650,1,1,650,0.15,650,650,650,100.0,1,1,650,0.15
+ecoli_shigella,supp_24aug,Burkina Faso,56,0,0,56,0.0,51,51,56,91.07,0,0,56,0.0
+ecoli_shigella,supp_24aug,Burundi,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Cameroon,152,0,0,152,0.0,151,151,152,99.34,0,0,152,0.0
+ecoli_shigella,supp_24aug,Central African Republic,158,0,0,158,0.0,158,158,158,100.0,0,0,158,0.0
+ecoli_shigella,supp_24aug,Congo,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Cote d'Ivoire,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Democratic Republic of the Congo,30,0,0,30,0.0,30,30,30,100.0,0,0,30,0.0
+ecoli_shigella,supp_24aug,Djibouti,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Egypt,470,5,5,470,1.06,453,453,470,96.38,5,5,470,1.06
+ecoli_shigella,supp_24aug,Eswatini,15,0,0,15,0.0,12,12,15,80.0,0,0,15,0.0
+ecoli_shigella,supp_24aug,Ethiopia,730,0,0,730,0.0,626,626,730,85.75,0,0,730,0.0
+ecoli_shigella,supp_24aug,Gabon,10,0,0,10,0.0,2,2,10,20.0,0,0,10,0.0
+ecoli_shigella,supp_24aug,Gambia,676,0,0,676,0.0,562,562,676,83.14,0,0,676,0.0
+ecoli_shigella,supp_24aug,Ghana,606,0,0,606,0.0,549,549,606,90.59,0,0,606,0.0
+ecoli_shigella,supp_24aug,Guinea,50,0,0,50,0.0,48,48,50,96.0,0,0,50,0.0
+ecoli_shigella,supp_24aug,Guinea-Bissau,27,0,0,27,0.0,19,19,27,70.37,0,0,27,0.0
+ecoli_shigella,supp_24aug,Kenya,4540,0,0,4540,0.0,3790,3790,4540,83.48,0,0,4540,0.0
+ecoli_shigella,supp_24aug,Liberia,1,0,0,1,0.0,0,0,1,0.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Libya,5,0,0,5,0.0,5,5,5,100.0,0,0,5,0.0
+ecoli_shigella,supp_24aug,Madagascar,1052,0,0,1052,0.0,1049,1049,1052,99.71,0,0,1052,0.0
+ecoli_shigella,supp_24aug,Malawi,4770,0,0,4770,0.0,4734,4734,4770,99.25,0,0,4770,0.0
+ecoli_shigella,supp_24aug,Mali,349,0,0,349,0.0,329,329,349,94.27,0,0,349,0.0
+ecoli_shigella,supp_24aug,Mauritius,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+ecoli_shigella,supp_24aug,Mayotte,36,0,0,36,0.0,36,36,36,100.0,0,0,36,0.0
+ecoli_shigella,supp_24aug,Morocco,79,0,0,79,0.0,74,74,79,93.67,0,0,79,0.0
+ecoli_shigella,supp_24aug,Mozambique,358,0,0,358,0.0,283,283,358,79.05,0,0,358,0.0
+ecoli_shigella,supp_24aug,Namibia,8,0,0,8,0.0,2,2,8,25.0,0,0,8,0.0
+ecoli_shigella,supp_24aug,Niger,324,0,0,324,0.0,324,324,324,100.0,0,0,324,0.0
+ecoli_shigella,supp_24aug,Nigeria,922,7,7,922,0.76,851,851,922,92.3,6,6,922,0.65
+ecoli_shigella,supp_24aug,Reunion,71,0,0,71,0.0,71,71,71,100.0,0,0,71,0.0
+ecoli_shigella,supp_24aug,Rwanda,204,0,0,204,0.0,203,203,204,99.51,0,0,204,0.0
+ecoli_shigella,supp_24aug,Sao Tome and Principe,108,0,0,108,0.0,108,108,108,100.0,0,0,108,0.0
+ecoli_shigella,supp_24aug,Senegal,204,0,0,204,0.0,202,202,204,99.02,0,0,204,0.0
+ecoli_shigella,supp_24aug,Somalia,4,0,0,4,0.0,3,3,4,75.0,0,0,4,0.0
+ecoli_shigella,supp_24aug,South Africa,1832,2,2,1832,0.11,1591,1591,1832,86.84,1,1,1832,0.05
+ecoli_shigella,supp_24aug,South Sudan,7,0,0,7,0.0,7,7,7,100.0,0,0,7,0.0
+ecoli_shigella,supp_24aug,Sudan,19,0,0,19,0.0,18,18,19,94.74,0,0,19,0.0
+ecoli_shigella,supp_24aug,Tanzania,1816,0,0,1816,0.0,1435,1435,1816,79.02,0,0,1816,0.0
+ecoli_shigella,supp_24aug,Togo,155,0,0,155,0.0,127,127,155,81.94,0,0,155,0.0
+ecoli_shigella,supp_24aug,Tunisia,207,3,3,207,1.45,207,207,207,100.0,3,3,207,1.45
+ecoli_shigella,supp_24aug,Uganda,828,0,0,828,0.0,779,779,828,94.08,0,0,828,0.0
+ecoli_shigella,supp_24aug,Zambia,221,36,36,221,16.29,212,212,221,95.93,36,36,221,16.29
+ecoli_shigella,supp_24aug,Zimbabwe,107,0,0,107,0.0,93,93,107,86.92,0,0,107,0.0
+klebsiella,supp_24aug,Algeria,41,0,0,41,0.0,41,41,41,100.0,0,0,41,0.0
+klebsiella,supp_24aug,Benin,2,0,0,2,0.0,2,2,2,100.0,0,0,2,0.0
+klebsiella,supp_24aug,Botswana,231,0,0,231,0.0,231,231,231,100.0,0,0,231,0.0
+klebsiella,supp_24aug,Burkina Faso,16,0,0,16,0.0,16,16,16,100.0,0,0,16,0.0
+klebsiella,supp_24aug,Cameroon,75,0,0,75,0.0,75,75,75,100.0,0,0,75,0.0
+klebsiella,supp_24aug,Central African Republic,16,0,0,16,0.0,16,16,16,100.0,0,0,16,0.0
+klebsiella,supp_24aug,Egypt,366,27,27,366,7.38,366,366,366,100.0,27,27,366,7.38
+klebsiella,supp_24aug,Ethiopia,639,0,0,639,0.0,639,639,639,100.0,0,0,639,0.0
+klebsiella,supp_24aug,Gambia,39,0,0,39,0.0,39,39,39,100.0,0,0,39,0.0
+klebsiella,supp_24aug,Ghana,563,0,0,563,0.0,563,563,563,100.0,0,0,563,0.0
+klebsiella,supp_24aug,Guinea,3,0,0,3,0.0,3,3,3,100.0,0,0,3,0.0
+klebsiella,supp_24aug,Kenya,1086,7,7,1086,0.64,1086,1086,1086,100.0,7,7,1086,0.64
+klebsiella,supp_24aug,Libya,24,0,0,24,0.0,24,24,24,100.0,0,0,24,0.0
+klebsiella,supp_24aug,Madagascar,320,0,0,320,0.0,320,320,320,100.0,0,0,320,0.0
+klebsiella,supp_24aug,Malawi,1500,0,0,1500,0.0,1500,1500,1500,100.0,0,0,1500,0.0
+klebsiella,supp_24aug,Mali,31,0,0,31,0.0,31,31,31,100.0,0,0,31,0.0
+klebsiella,supp_24aug,Morocco,57,0,0,57,0.0,57,57,57,100.0,0,0,57,0.0
+klebsiella,supp_24aug,Mozambique,24,0,0,24,0.0,24,24,24,100.0,0,0,24,0.0
+klebsiella,supp_24aug,Niger,9,0,0,9,0.0,9,9,9,100.0,0,0,9,0.0
+klebsiella,supp_24aug,Nigeria,574,57,57,574,9.93,574,574,574,100.0,57,57,574,9.93
+klebsiella,supp_24aug,Rwanda,26,0,0,26,0.0,26,26,26,100.0,0,0,26,0.0
+klebsiella,supp_24aug,Senegal,237,0,0,237,0.0,237,237,237,100.0,0,0,237,0.0
+klebsiella,supp_24aug,South Africa,2543,14,14,2543,0.55,2543,2543,2543,100.0,14,14,2543,0.55
+klebsiella,supp_24aug,Sudan,22,0,0,22,0.0,22,22,22,100.0,0,0,22,0.0
+klebsiella,supp_24aug,Tanzania,578,0,0,578,0.0,578,578,578,100.0,0,0,578,0.0
+klebsiella,supp_24aug,Togo,1,0,0,1,0.0,1,1,1,100.0,0,0,1,0.0
+klebsiella,supp_24aug,Tunisia,518,96,96,518,18.53,518,518,518,100.0,96,96,518,18.53
+klebsiella,supp_24aug,Uganda,374,0,0,374,0.0,374,374,374,100.0,0,0,374,0.0
+klebsiella,supp_24aug,Zambia,250,39,39,250,15.6,250,250,250,100.0,39,39,250,15.6

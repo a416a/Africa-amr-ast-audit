@@ -1,0 +1,6 @@
+Country,E. coli/Shigella,Klebsiella,Combined,Records with AST,ecoli_shigella_records_num,klebsiella_records_num,combined_records_num,ecoli_shigella_ast_num,klebsiella_ast_num,combined_ast_num,source_csv
+Malawi,"5,323","1,929","7,252",0,5323,1929,7252,0,0,0,data/processed/main_tables/country_coverage.csv
+Kenya,"4,544","1,086","5,630",7,4544,1086,5630,0,7,7,data/processed/main_tables/country_coverage.csv
+South Africa,"1,843","2,558","4,401",16,1843,2558,4401,2,14,16,data/processed/main_tables/country_coverage.csv
+Tanzania,"1,816",578,"2,394",0,1816,578,2394,0,0,0,data/processed/main_tables/country_coverage.csv
+Nigeria,997,703,"1,700",64,997,703,1700,7,57,64,data/processed/main_tables/country_coverage.csv

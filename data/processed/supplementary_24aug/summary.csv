@@ -1,0 +1,3 @@
+dataset,table_version,total_records,unique_biosample,countries,countries_with_ast,countries_zero_ast,ast_populated,ast_numerator,ast_denominator,ast_pct,amr_core_populated,amr_core_numerator,amr_core_denominator,amr_core_pct,overlap,overlap_numerator,overlap_denominator
+ecoli_shigella,supp_24aug,21982,21982,47,7,40,79,79,21982,0.36,19969,19969,21982,90.84,77,77,21982
+klebsiella,supp_24aug,10165,10165,29,6,23,240,240,10165,2.36,10165,10165,10165,100.0,240,240,10165

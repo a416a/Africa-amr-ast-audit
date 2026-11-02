@@ -1,0 +1,31 @@
+dataset,table_version,bioproject_acc,bioproject_center,total_records,numerator_total,denominator_total,pct_of_dataset,n_countries,country_breakdown,ast_populated,ast_numerator,ast_denominator,ast_pct
+ecoli_shigella,supp_24aug,PRJEB37378,Wellcome Sanger Institute,2920,2920,21982,13.28,1,Malawi: 2920,0,0,2920,0.0
+ecoli_shigella,supp_24aug,PRJNA962904,Centers for Disease Control and Prevention,1958,1958,21982,8.91,2,Kenya: 1317; Botswana: 641,0,0,1958,0.0
+ecoli_shigella,supp_24aug,PRJEB32607,UNIVERSITY OF EDINBURGH,1640,1640,21982,7.46,1,Kenya: 1640,0,0,1640,0.0
+ecoli_shigella,supp_24aug,PRJEB64290,Wellcome Sanger Institute,1135,1135,21982,5.16,1,Malawi: 1135,0,0,1135,0.0
+ecoli_shigella,supp_24aug,PRJEB104706,Institut Pasteur,618,618,21982,2.81,5,Madagascar: 205; Central African Republic: 158; Cameroon: 119; Senegal: 117; Morocco: 19,0,0,618,0.0
+ecoli_shigella,supp_24aug,PRJNA578301,washington state university,498,498,21982,2.27,1,Tanzania: 498,0,0,498,0.0
+ecoli_shigella,supp_24aug,PRJEB55173,"university of liverpool, institute of infection, veterinary and ecological sciences",479,479,21982,2.18,1,South Africa: 479,0,0,479,0.0
+ecoli_shigella,supp_24aug,PRJNA787774,Institut Pasteur of Madagascar,476,476,21982,2.17,1,Madagascar: 476,0,0,476,0.0
+ecoli_shigella,supp_24aug,PRJNA607273,"University of Maryland, School of Medicine",428,428,21982,1.95,4,Kenya: 156; Gambia: 113; Mali: 88; Mozambique: 71,0,0,428,0.0
+ecoli_shigella,supp_24aug,PRJNA1078535,WRAIR-Africa,400,400,21982,1.82,1,Kenya: 400,0,0,400,0.0
+ecoli_shigella,supp_24aug,PRJEB45383,"Institute of Infection, Veterinary & Ecological Sciences",374,374,21982,1.7,4,Gambia: 154; Kenya: 140; Mali: 46; Mozambique: 34,0,0,374,0.0
+ecoli_shigella,supp_24aug,PRJEB65965,Wellcome Sanger Institute,321,321,21982,1.46,1,Malawi: 321,0,0,321,0.0
+ecoli_shigella,supp_24aug,PRJEB71714,the seqafrica consortium,265,265,21982,1.21,1,Tanzania: 265,0,0,265,0.0
+ecoli_shigella,supp_24aug,PRJEB73590,Technical University of Denmark,259,259,21982,1.18,4,Ethiopia: 152; Mozambique: 77; Tanzania: 20; Nigeria: 10,0,0,259,0.0
+ecoli_shigella,supp_24aug,PRJEB39739,EnteroBase,258,258,21982,1.17,2,South Africa: 135; Ethiopia: 123,0,0,258,0.0
+klebsiella,supp_24aug,PRJEB37378,Wellcome Sanger Institute,1134,1134,10165,11.16,1,Malawi: 1134,0,0,1134,0.0
+klebsiella,supp_24aug,PRJNA1369306,University of the Witwatersrand,691,691,10165,6.8,1,South Africa: 691,0,0,691,0.0
+klebsiella,supp_24aug,PRJNA962904,Centers for Disease Control and Prevention,511,511,10165,5.03,2,Kenya: 370; Botswana: 141,0,0,511,0.0
+klebsiella,supp_24aug,PRJEB63361,Universitaetsklinikum Freiburg,405,405,10165,3.98,1,South Africa: 405,0,0,405,0.0
+klebsiella,supp_24aug,PRJEB29143,Genopole Institut Pasteur,392,392,10165,3.86,2,Madagascar: 256; Senegal: 136,0,0,392,0.0
+klebsiella,supp_24aug,PRJNA1274034,London School of Hygiene & Tropical Medicine,292,292,10165,2.87,7,Ethiopia: 86; Tanzania: 53; Malawi: 44; Zambia: 32; Nigeria: 27; Ghana: 26; South Africa: 24,0,0,292,0.0
+klebsiella,supp_24aug,PRJEB65965,Wellcome Sanger Institute,279,279,10165,2.74,1,Malawi: 279,0,0,279,0.0
+klebsiella,supp_24aug,PRJEB98550,London School of Hygiene & Tropical Medicine,277,277,10165,2.73,1,Tunisia: 277,0,0,277,0.0
+klebsiella,supp_24aug,PRJNA1396916,London School of Hygiene & Tropical Medicine,259,259,10165,2.55,1,Ethiopia: 259,0,0,259,0.0
+klebsiella,supp_24aug,PRJNA1265413,KEMRI Wellcome Trust Research Programme,227,227,10165,2.23,1,Kenya: 227,0,0,227,0.0
+klebsiella,supp_24aug,PRJNA906096,Noguchi Memorial Institute for Medical Research,216,216,10165,2.12,1,Ghana: 216,0,0,216,0.0
+klebsiella,supp_24aug,PRJNA1200291,University of the Witwatersrand,215,215,10165,2.12,1,South Africa: 215,0,0,215,0.0
+klebsiella,supp_24aug,PRJNA796486,National Institute for Communicable Disease,197,197,10165,1.94,1,South Africa: 197,0,0,197,0.0
+klebsiella,supp_24aug,PRJNA1354878,MRSN BI Team,195,195,10165,1.92,2,Kenya: 159; Uganda: 36,0,0,195,0.0
+klebsiella,supp_24aug,PRJEB33565,UNIVERSITY OF OXFORD,193,193,10165,1.9,4,Ethiopia: 96; Nigeria: 58; Rwanda: 23; South Africa: 16,0,0,193,0.0

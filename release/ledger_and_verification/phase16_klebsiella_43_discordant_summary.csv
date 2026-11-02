@@ -1,0 +1,9 @@
+gene_family,total_discordant_c,numerator,denominator,pct_of_43,meropenem_S,meropenem_I,resistant_to_imipenem_or_ertapenem,meropenem_mic_distribution
+OXA-48-like only (excl. OXA-204),21,21,43,48.8,15,6,5,==0.125 mg/L (n=2); ==0.25 mg/L (n=3); ==0.5 mg/L (n=6); ==1 mg/L (n=2); ==2 mg/L (n=3); ==4 mg/L (n=2); ==8 mg/L (n=3)
+OXA-204 only,8,8,43,18.6,8,0,0,==0.25 mg/L (n=2); ==0.5 mg/L (n=2); ==1 mg/L (n=3); ==2 mg/L (n=1)
+NDM only,12,12,43,27.9,3,9,7,==0.5 mg/L (n=1); ==2 mg/L (n=2); ==4 mg/L (n=2); ==8 mg/L (n=7)
+OXA-48-like + NDM,1,1,43,2.3,0,1,1,==8 mg/L (n=1)
+VIM only,1,1,43,2.3,1,0,1,==2 mg/L (n=1)
+KPC only,0,0,43,0.0,0,0,0,
+Subtotal: All OXA-48-like only (incl. OXA-204),29,29,43,67.4,23,6,5,==0.125 mg/L (n=2); ==0.25 mg/L (n=5); ==0.5 mg/L (n=8); ==1 mg/L (n=5); ==2 mg/L (n=4); ==4 mg/L (n=2); ==8 mg/L (n=3)
+Total (All 43 Discordant Klebsiella Meropenem S/I + Carbapenemase+),43,43,43,100.0,27,16,14,==0.125 mg/L (n=2); ==0.25 mg/L (n=5); ==0.5 mg/L (n=9); ==1 mg/L (n=5); ==2 mg/L (n=7); ==4 mg/L (n=4); ==8 mg/L (n=11)

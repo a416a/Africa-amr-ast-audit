@@ -1,0 +1,44 @@
+biosample_acc,bioproject_acc,country,carbapenemase_genes,gene_family,in_old_phase7_8_35,meropenem_call,meropenem_mic,imipenem_call,imipenem_mic,ertapenem_call,ertapenem_mic,carb_aggregated_call
+SAMN12738925,PRJNA565241,South Africa,blaOXA-181,OXA-48-like only (excl. OXA-204),True,I,==2 mg/L,R,==4 mg/L,R,>1 mg/L,R
+SAMN22169093,PRJNA769740,South Africa,blaOXA-181,OXA-48-like only (excl. OXA-204),True,S,==1 mg/L,S,==0.5 mg/L,R,==2 mg/L,R
+SAMN43765505,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.25 mg/L,S,==1 mg/L,,,S
+SAMN43765583,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765504,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==2 mg/L,S,==1 mg/L,,,S
+SAMN43765575,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==2 mg/L,I,==4 mg/L,,,I
+SAMN43765503,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==1 mg/L,S,==1 mg/L,,,S
+SAMN43765563,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765560,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,I,==4 mg/L,I,==4 mg/L,,,I
+SAMN43765552,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,I,==4 mg/L,S,==2 mg/L,,,I
+SAMN43765548,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765501,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==1 mg/L,S,==2 mg/L,,,S
+SAMN43765541,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,S,==2 mg/L,S,==1 mg/L,,,S
+SAMN43765540,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,I,==8 mg/L,I,==4 mg/L,,,I
+SAMN43765538,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==8 mg/L,R,==16 mg/L,,,R
+SAMN43765537,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==4 mg/L,S,==2 mg/L,,,I
+SAMN43765536,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==8 mg/L,I,==4 mg/L,,,I
+SAMN43765500,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==0.25 mg/L,S,==1 mg/L,,,S
+SAMN43765535,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,S,==0.5 mg/L,S,==0.5 mg/L,,,S
+SAMN43765534,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765530,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==1 mg/L,S,==0.25 mg/L,,,S
+SAMN43765529,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765527,PRJNA1160997,Tunisia,blaNDM-1,NDM only,True,S,==2 mg/L,I,==4 mg/L,,,I
+SAMN43765526,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==1 mg/L,,,S
+SAMN43765499,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==0.5 mg/L,S,==1 mg/L,,,S
+SAMN43765525,PRJNA1160997,Tunisia,"blaNDM-1,blaOXA-48",OXA-48-like + NDM,True,I,==8 mg/L,R,==8 mg/L,,,R
+SAMN43765523,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==0.5 mg/L,,,S
+SAMN43765522,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.125 mg/L,S,==1 mg/L,,,S
+SAMN43765521,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.125 mg/L,S,==1 mg/L,,,S
+SAMN43765520,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==2 mg/L,,,S
+SAMN43765518,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.25 mg/L,S,==0.5 mg/L,,,S
+SAMN43765517,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==0.5 mg/L,,,S
+SAMN43765498,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==0.5 mg/L,S,==1 mg/L,,,S
+SAMN43765515,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==1 mg/L,,,S
+SAMN43765513,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.5 mg/L,S,==1 mg/L,,,S
+SAMN43765512,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==1 mg/L,S,==0.5 mg/L,,,S
+SAMN43765509,PRJNA1160997,Tunisia,blaVIM-1,VIM only,True,S,==2 mg/L,R,==8 mg/L,,,R
+SAMN43765508,PRJNA1160997,Tunisia,blaOXA-48,OXA-48-like only (excl. OXA-204),True,S,==0.25 mg/L,S,==2 mg/L,,,S
+SAMN43765497,PRJNA1160997,Tunisia,blaOXA-204,OXA-204 only,False,S,==0.25 mg/L,S,==1 mg/L,,,S
+SAMN51434766,PRJNA1322038,Nigeria,blaNDM-1,NDM only,True,I,==8 mg/L,R,>16 mg/L,R,>8 mg/L,R
+SAMN51434762,PRJNA1322038,Nigeria,blaNDM-1,NDM only,True,I,==4 mg/L,R,>16 mg/L,R,>8 mg/L,R
+SAMN51434745,PRJNA1322038,Egypt,blaNDM-19,NDM only,True,I,==8 mg/L,R,>16 mg/L,R,>8 mg/L,R
+SAMN51434740,PRJNA1322038,Egypt,blaOXA-181,OXA-48-like only (excl. OXA-204),True,S,==2 mg/L,S,==2 mg/L,R,>8 mg/L,R

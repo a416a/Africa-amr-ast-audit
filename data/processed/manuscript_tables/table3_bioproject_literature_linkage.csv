@@ -1,0 +1,11 @@
+BioProject (setting),AST in NCBI,Linked literature,bioproject_acc,ecoli_records,klebsiella_records,combined_records,ecoli_ast,klebsiella_ast,combined_ast
+PRJNA1322038 (multi-country collection),Yes (127 records),"Preprint reports MICs (broth microdilution, VITEK 2) and states that VITEK 2 AST is deposited in NCBI (Duarte et al., 2026); not peer reviewed",PRJNA1322038,47,80,127,47,80,127
+PRJNA1160997 (Tunisia),Yes (96 records),"Summary percentages only (Menif et al., 2026)",PRJNA1160997,0,96,96,0,96,96
+PRJNA1242317 (Algeria),Yes (25 records),No paper found,PRJNA1242317,25,0,25,25,0,25
+"PRJNA1156689 (Nigeria, CAMRA)",Partial (46 of 115 records),No paper found,PRJNA1156689,6,109,115,2,44,46
+PRJNA351846 (Nigeria),No,"Per-isolate MICs for 7 isolates in the paper (Brinkac et al., 2019)",PRJNA351846,0,93,93,0,0,0
+"PRJEB37378 (Malawi, DRUM)",No,"Phenotypic work limited to ESBL screening (Cocker et al., 2023; O'Ferrall et al., 2026); per-isolate profiles in BioStudies are genotypic; Salmonella paper genotypic only (Rigby et al., 2025)",PRJEB37378,2920,1134,4054,0,0,0
+PRJEB32607 (Nairobi),No,"Two genomic papers without phenotypic AST (Muloi et al., 2022a, 2022b); earlier papers from the same study report disk-diffusion AST (Hassell et al., 2019; Muloi et al., 2019); overlap not testable",PRJEB32607,1640,0,1640,0,0,0
+PRJNA1274034 (neonatal sepsis),No,"Genomic papers without phenotypic AST (Odih et al., 2026; Stanton et al., 2026)",PRJNA1274034,131,292,423,0,0,0
+"PRJNA962904 (CDC; Kenya, Botswana)",No,No paper cites the accession,PRJNA962904,1958,511,2469,0,0,0
+"PRJEB64290, PRJEB65965, PRJEB98550, PRJNA508509",No,No linked paper found,PRJEB64290;PRJEB65965;PRJEB98550;PRJNA508509,2023,1017,3040,0,0,0

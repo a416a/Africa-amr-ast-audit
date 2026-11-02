@@ -1,0 +1,5 @@
+species_group_strict,records,ast,table_version,numerator,denominator,pct,ast_numerator,ast_denominator,ast_pct
+K. pneumoniae (strict),9505,231,supp_24aug,9505,10165,93.51,231,9505,2.43
+K. variicola,336,2,supp_24aug,336,10165,3.31,2,336,0.6
+K. quasipneumoniae,300,7,supp_24aug,300,10165,2.95,7,300,2.33
+K. aerogenes,24,0,supp_24aug,24,10165,0.24,0,24,0.0

@@ -1,0 +1,22 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours.
+cff-version: 1.2.0
+title: "Availability and Linkage of Phenotypic AST Data in Public E. coli and Klebsiella Genomes from Africa: An Audit of NCBI Pathogen Detection"
+message: "If you use this software or data, please cite it as below."
+type: software
+authors:
+  - family-names: Azeem
+    given-names: Muhammad
+    affiliation: "Department of Computer Science, Government College University Faisalabad, Pakistan"
+version: 0.1.0
+date-released: 2026-11-02
+repository-code: "https://github.com/a416a/Africa-amr-ast-audit"
+license: MIT
+keywords:
+  - antimicrobial-resistance
+  - AMR
+  - NCBI Pathogen Detection
+  - bioinformatics
+  - genomics
+  - Africa
+  - reproducible-research

@@ -1,0 +1,11 @@
+ncbi_ast_dimension,literature_ast_dimension,n_bioprojects,bioproject_list,total_isolate_records,total_ncbi_ast_records
+No (0% in NCBI),Earlier study AST papers exist; isolate overlap not testable,1,PRJEB32607,1640,0
+No (0% in NCBI),Genomic paper without phenotypic AST,1,PRJNA1274034,423,0
+No (0% in NCBI),No linked paper found,4,PRJEB64290; PRJEB65965; PRJEB98550; PRJNA508509,3040,0
+No (0% in NCBI),No paper cites accession (programme papers unlinked),1,PRJNA962904,2469,0
+No (0% in NCBI),No per-isolate AST (ESBL screening only),1,PRJEB37378,4054,0
+No (0% in NCBI),Per-isolate MICs/AST reported in paper/preprint,1,PRJNA351846,93,0
+Partial (40.0% in NCBI: 46/115),No linked paper found,1,PRJNA1156689,115,46
+Yes (100% in NCBI),No linked paper found,1,PRJNA1242317,25,25
+Yes (100% in NCBI),Per-isolate MICs/AST reported in paper/preprint,1,PRJNA1322038,127,127
+Yes (100% in NCBI),Summary percentages only in paper,1,PRJNA1160997,96,96

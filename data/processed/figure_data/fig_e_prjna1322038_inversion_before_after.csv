@@ -1,0 +1,4 @@
+scope,bioproject_acc,n_isolates,total_drug_calls,before_tsv_R_calls,before_tsv_R_pct,before_tsv_I_calls,before_tsv_I_pct,before_tsv_S_calls,before_tsv_S_pct,after_biosample_R_calls,after_biosample_R_pct,after_biosample_I_calls,after_biosample_I_pct,after_biosample_S_calls,after_biosample_S_pct,inverted_S_to_R_calls,inverted_R_to_S_calls,total_inverted_SR_calls,inverted_SR_pct,unchanged_I_calls
+ecoli_shigella,PRJNA1322038,47,1216,389,32.0,51,4.2,776,63.8,776,63.8,51,4.2,389,32.0,776,389,1165,95.8,51
+klebsiella,PRJNA1322038,80,2066,527,25.5,105,5.1,1434,69.4,1434,69.4,105,5.1,527,25.5,1434,527,1961,94.9,105
+combined_prjna1322038,PRJNA1322038,127,3282,916,27.9,156,4.8,2210,67.3,2210,67.3,156,4.8,916,27.9,2210,916,3126,95.2,156

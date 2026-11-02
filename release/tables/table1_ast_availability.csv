@@ -1,0 +1,14 @@
+metric,ecoli_shigella,klebsiella,combined,ecoli_shigella_numeric,klebsiella_numeric,combined_numeric
+Total African records,"23,090","11,243","34,333",23090.0,11243.0,34333.0
+Unique BioSample accessions (Africa),"23,090","11,243","34,333",23090.0,11243.0,34333.0
+"Records with AST — Africa (n, %, [Wilson 95% CI])",79 (0.34%) [0.27-0.43%],240 (2.13%) [1.88-2.42%],319 (0.93%) [0.83-1.04%],79.0,240.0,319.0
+Records without AST — Africa,"23,011","11,003","34,014",23011.0,11003.0,34014.0
+Country/territory labels — total (Africa),47,31,47,47.0,31.0,47.0
+Country/territory labels — with AST (Africa),7,6,8,7.0,6.0,8.0
+Country/territory labels — without AST (Africa),40,25,39,40.0,25.0,39.0
+BioProjects contributing AST (Africa),6,7,11,6.0,7.0,11.0
+Share of AST in top 3 BioProjects (Africa),93.7% (74/79) [86.0-97.3%],91.7% (220/240) [87.5-94.5%],92.2% (294/319) [88.7-94.6%],93.7,91.7,92.2
+"Comparator: Rest of World — Non-Africa AST (n/N, %, [Wilson 95% CI])","2.22% (10,831/488,273) [2.18-2.26%]","1.45% (2,142/147,476) [1.39-1.51%]","2.04% (12,973/635,749) [2.01-2.08%]",10831.0,2142.0,12973.0
+"Comparator: Rest of World — Uncertain/Missing Location AST (n/N, %, [Wilson 95% CI])","0.18% (142/77,237) [0.16-0.22%]","1.36% (252/18,513) [1.20-1.54%]","0.41% (394/95,750) [0.37-0.45%]",142.0,252.0,394.0
+"Comparator: Rest of World — Pooled (Non-Africa + Uncertain) AST (n/N, %, [Wilson 95% CI])","1.94% (10,973/565,510) [1.90-1.98%]","1.44% (2,394/165,989) [1.39-1.50%]","1.83% (13,367/731,499) [1.80-1.86%]",10973.0,2394.0,13367.0
+"Comparator: Global Total AST (n/N, %, [Wilson 95% CI])","1.88% (11,052/588,600) [1.84-1.91%]","1.49% (2,634/177,232) [1.43-1.54%]","1.79% (13,686/765,832) [1.76-1.82%]",11052.0,2634.0,13686.0

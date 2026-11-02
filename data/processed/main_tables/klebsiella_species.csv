@@ -1,0 +1,11 @@
+table_version,scientific_name,species_group_strict,record_count,numerator,denominator,pct,ast_populated,ast_numerator,ast_denominator,ast_pct
+main_9oct,Klebsiella pneumoniae,K. pneumoniae (strict),10150,10150,11243,90.28,229,229,10150,2.26
+main_9oct,Klebsiella pneumoniae subsp. pneumoniae CIP 52.145 = B5055,K. pneumoniae (strict),281,281,11243,2.5,0,0,281,0.0
+main_9oct,Klebsiella variicola,K. variicola,278,278,11243,2.47,2,2,278,0.72
+main_9oct,Klebsiella quasipneumoniae,K. quasipneumoniae,149,149,11243,1.33,3,3,149,2.01
+main_9oct,Klebsiella pneumoniae subsp. pneumoniae,K. pneumoniae (strict),133,133,11243,1.18,2,2,133,1.5
+main_9oct,Klebsiella quasipneumoniae subsp. similipneumoniae,K. quasipneumoniae,129,129,11243,1.15,4,4,129,3.1
+main_9oct,Klebsiella variicola subsp. variicola,K. variicola,63,63,11243,0.56,0,0,63,0.0
+main_9oct,Klebsiella quasipneumoniae subsp. quasipneumoniae,K. quasipneumoniae,32,32,11243,0.28,0,0,32,0.0
+main_9oct,Klebsiella aerogenes,K. aerogenes,24,24,11243,0.21,0,0,24,0.0
+main_9oct,Klebsiella variicola subsp. tropica,K. variicola,4,4,11243,0.04,0,0,4,0.0

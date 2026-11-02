@@ -1,0 +1,84 @@
+scope,drug,n_tested,before_tsv_R,before_tsv_I,before_tsv_S,before_tsv_R_pct,before_tsv_R_wilson_95ci_low,before_tsv_R_wilson_95ci_high,after_biosample_R,after_biosample_I,after_biosample_S,after_biosample_R_pct,after_biosample_R_wilson_95ci_low,after_biosample_R_wilson_95ci_high
+ecoli_shigella,amikacin,47,44,3,0,93.6,82.8,97.8,0,3,44,0.0,0.0,7.6
+ecoli_shigella,amoxicillin-clavulanic acid,47,12,0,35,25.5,15.3,39.5,35,0,12,74.5,60.5,84.7
+ecoli_shigella,ampicillin,47,2,0,45,4.3,1.2,14.2,45,0,2,95.7,85.8,98.8
+ecoli_shigella,aztreonam,43,2,3,38,4.7,1.3,15.5,38,3,2,88.4,75.5,94.9
+ecoli_shigella,cefalexin,45,3,0,42,6.7,2.3,17.9,42,0,3,93.3,82.1,97.7
+ecoli_shigella,cefalotin,47,4,0,43,8.5,3.4,19.9,43,0,4,91.5,80.1,96.6
+ecoli_shigella,cefepime,47,6,0,41,12.8,6.0,25.2,41,0,6,87.2,74.8,94.0
+ecoli_shigella,cefoperazone,47,4,1,42,8.5,3.4,19.9,42,1,4,89.4,77.4,95.4
+ecoli_shigella,cefoxitin,47,20,7,20,42.6,29.5,56.7,20,7,20,42.6,29.5,56.7
+ecoli_shigella,ceftazidime,47,4,1,42,8.5,3.4,19.9,42,1,4,89.4,77.4,95.4
+ecoli_shigella,ceftiofur,47,2,1,44,4.3,1.2,14.2,44,1,2,93.6,82.8,97.8
+ecoli_shigella,ceftolozane-tazobactam,4,2,0,2,50.0,15.0,85.0,2,0,2,50.0,15.0,85.0
+ecoli_shigella,ceftriaxone,47,3,0,44,6.4,2.2,17.2,44,0,3,93.6,82.8,97.8
+ecoli_shigella,ciprofloxacin,47,2,1,44,4.3,1.2,14.2,44,1,2,93.6,82.8,97.8
+ecoli_shigella,enrofloxacin,46,3,0,43,6.5,2.2,17.5,43,0,3,93.5,82.5,97.8
+ecoli_shigella,ertapenem,47,39,1,7,83.0,69.9,91.1,7,1,39,14.9,7.4,27.7
+ecoli_shigella,florfenicol,47,4,12,31,8.5,3.4,19.9,31,12,4,66.0,51.7,77.8
+ecoli_shigella,gentamicin,47,20,0,27,42.6,29.5,56.7,27,0,20,57.4,43.3,70.5
+ecoli_shigella,imipenem,47,41,5,1,87.2,74.8,94.0,1,5,41,2.1,0.4,11.1
+ecoli_shigella,marbofloxacin,47,3,0,44,6.4,2.2,17.2,44,0,3,93.6,82.8,97.8
+ecoli_shigella,meropenem,47,40,2,5,85.1,72.3,92.6,5,2,40,10.6,4.6,22.6
+ecoli_shigella,neomycin,47,40,6,1,85.1,72.3,92.6,1,6,40,2.1,0.4,11.1
+ecoli_shigella,piperacillin-tazobactam,47,24,1,22,51.1,37.2,64.7,22,1,24,46.8,33.3,60.8
+ecoli_shigella,polymyxin b,47,45,0,2,95.7,85.8,98.8,2,0,45,4.3,1.2,14.2
+ecoli_shigella,tetracycline,1,0,0,1,0.0,0.0,79.3,1,0,0,100.0,20.7,100.0
+ecoli_shigella,ticarcillin-clavulanic acid,47,4,6,37,8.5,3.4,19.9,37,6,4,78.7,65.1,88.0
+ecoli_shigella,tobramycin,43,12,1,30,27.9,16.7,42.7,30,1,12,69.8,54.9,81.4
+ecoli_shigella,trimethoprim-sulfamethoxazole,47,4,0,43,8.5,3.4,19.9,43,0,4,91.5,80.1,96.6
+klebsiella,amikacin,80,52,4,24,65.0,54.1,74.5,24,4,52,30.0,21.1,40.8
+klebsiella,amoxicillin-clavulanic acid,80,15,0,65,18.8,11.7,28.7,65,0,15,81.2,71.3,88.3
+klebsiella,ampicillin,80,0,0,80,0.0,0.0,4.6,80,0,0,100.0,95.4,100.0
+klebsiella,aztreonam,67,10,0,57,14.9,8.3,25.3,57,0,10,85.1,74.7,91.7
+klebsiella,cefalexin,80,6,0,74,7.5,3.5,15.4,74,0,6,92.5,84.6,96.5
+klebsiella,cefalotin,80,5,1,74,6.2,2.7,13.8,74,1,5,92.5,84.6,96.5
+klebsiella,cefepime,80,6,3,71,7.5,3.5,15.4,71,3,6,88.8,80.0,94.0
+klebsiella,cefoperazone,80,6,0,74,7.5,3.5,15.4,74,0,6,92.5,84.6,96.5
+klebsiella,cefoxitin,80,39,3,38,48.8,38.1,59.5,38,3,39,47.5,36.9,58.3
+klebsiella,ceftazidime,80,8,0,72,10.0,5.2,18.5,72,0,8,90.0,81.5,94.8
+klebsiella,ceftiofur,80,6,0,74,7.5,3.5,15.4,74,0,6,92.5,84.6,96.5
+klebsiella,ceftolozane-tazobactam,13,6,0,7,46.2,23.2,70.9,7,0,6,53.8,29.1,76.8
+klebsiella,ceftriaxone,80,6,0,74,7.5,3.5,15.4,74,0,6,92.5,84.6,96.5
+klebsiella,ciprofloxacin,80,5,1,74,6.2,2.7,13.8,74,1,5,92.5,84.6,96.5
+klebsiella,enrofloxacin,80,8,22,50,10.0,5.2,18.5,50,22,8,62.5,51.5,72.3
+klebsiella,ertapenem,80,40,1,39,50.0,39.3,60.7,39,1,40,48.8,38.1,59.5
+klebsiella,florfenicol,80,3,32,45,3.8,1.3,10.5,45,32,3,56.2,45.3,66.6
+klebsiella,gentamicin,80,25,3,52,31.2,22.2,42.1,52,3,25,65.0,54.1,74.5
+klebsiella,imipenem,80,45,1,34,56.2,45.3,66.6,34,1,45,42.5,32.3,53.4
+klebsiella,marbofloxacin,80,30,0,50,37.5,27.7,48.5,50,0,30,62.5,51.5,72.3
+klebsiella,meropenem,80,44,3,33,55.0,44.1,65.4,33,3,44,41.2,31.1,52.2
+klebsiella,neomycin,80,57,10,13,71.2,60.5,80.0,13,10,57,16.2,9.7,25.8
+klebsiella,piperacillin-tazobactam,80,18,13,49,22.5,14.7,32.8,49,13,18,61.3,50.3,71.2
+klebsiella,polymyxin b,79,62,0,17,78.5,68.2,86.1,17,0,62,21.5,13.9,31.8
+klebsiella,ticarcillin-clavulanic acid,80,5,3,72,6.2,2.7,13.8,72,3,5,90.0,81.5,94.8
+klebsiella,tobramycin,67,9,5,53,13.4,7.2,23.6,53,5,9,79.1,67.9,87.1
+klebsiella,trimethoprim-sulfamethoxazole,80,11,0,69,13.8,7.9,23.0,69,0,11,86.2,77.0,92.1
+combined_prjna1322038,amikacin,127,96,7,24,75.6,67.4,82.2,24,7,96,18.9,13.0,26.6
+combined_prjna1322038,amoxicillin-clavulanic acid,127,27,0,100,21.3,15.0,29.2,100,0,27,78.7,70.8,85.0
+combined_prjna1322038,ampicillin,127,2,0,125,1.6,0.4,5.6,125,0,2,98.4,94.4,99.6
+combined_prjna1322038,aztreonam,110,12,3,95,10.9,6.4,18.1,95,3,12,86.4,78.7,91.6
+combined_prjna1322038,cefalexin,125,9,0,116,7.2,3.8,13.1,116,0,9,92.8,86.9,96.2
+combined_prjna1322038,cefalotin,127,9,1,117,7.1,3.8,12.9,117,1,9,92.1,86.1,95.7
+combined_prjna1322038,cefepime,127,12,3,112,9.4,5.5,15.8,112,3,12,88.2,81.4,92.7
+combined_prjna1322038,cefoperazone,127,10,1,116,7.9,4.3,13.9,116,1,10,91.3,85.2,95.1
+combined_prjna1322038,cefoxitin,127,59,10,58,46.5,38.0,55.1,58,10,59,45.7,37.3,54.3
+combined_prjna1322038,ceftazidime,127,12,1,114,9.4,5.5,15.8,114,1,12,89.8,83.3,93.9
+combined_prjna1322038,ceftiofur,127,8,1,118,6.3,3.2,11.9,118,1,8,92.9,87.1,96.2
+combined_prjna1322038,ceftolozane-tazobactam,17,8,0,9,47.1,26.2,69.0,9,0,8,52.9,31.0,73.8
+combined_prjna1322038,ceftriaxone,127,9,0,118,7.1,3.8,12.9,118,0,9,92.9,87.1,96.2
+combined_prjna1322038,ciprofloxacin,127,7,2,118,5.5,2.7,10.9,118,2,7,92.9,87.1,96.2
+combined_prjna1322038,enrofloxacin,126,11,22,93,8.7,4.9,15.0,93,22,11,73.8,65.5,80.7
+combined_prjna1322038,ertapenem,127,79,2,46,62.2,53.5,70.2,46,2,79,36.2,28.4,44.9
+combined_prjna1322038,florfenicol,127,7,44,76,5.5,2.7,10.9,76,44,7,59.8,51.1,68.0
+combined_prjna1322038,gentamicin,127,45,3,79,35.4,27.7,44.1,79,3,45,62.2,53.5,70.2
+combined_prjna1322038,imipenem,127,86,6,35,67.7,59.2,75.2,35,6,86,27.6,20.5,35.9
+combined_prjna1322038,marbofloxacin,127,33,0,94,26.0,19.1,34.2,94,0,33,74.0,65.8,80.9
+combined_prjna1322038,meropenem,127,84,5,38,66.1,57.5,73.8,38,5,84,29.9,22.6,38.4
+combined_prjna1322038,neomycin,127,97,16,14,76.4,68.3,82.9,14,16,97,11.0,6.7,17.7
+combined_prjna1322038,piperacillin-tazobactam,127,42,14,71,33.1,25.5,41.6,71,14,42,55.9,47.2,64.2
+combined_prjna1322038,polymyxin b,126,107,0,19,84.9,77.6,90.1,19,0,107,15.1,9.9,22.4
+combined_prjna1322038,tetracycline,1,0,0,1,0.0,0.0,79.3,1,0,0,100.0,20.7,100.0
+combined_prjna1322038,ticarcillin-clavulanic acid,127,9,9,109,7.1,3.8,12.9,109,9,9,85.8,78.7,90.8
+combined_prjna1322038,tobramycin,110,21,6,83,19.1,12.8,27.4,83,6,21,75.5,66.6,82.5
+combined_prjna1322038,trimethoprim-sulfamethoxazole,127,15,0,112,11.8,7.3,18.6,112,0,15,88.2,81.4,92.7

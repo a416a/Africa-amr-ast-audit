@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<PathogenGroupDescriptor>
+  <PathogenGroup accession="PDG000000004" version="6359" complete="1">PDG000000004.6359</PathogenGroup>
+  <Metadata complete="1" publication_date="2026-10-13T02:14Z"/>
+  <Clusters complete="1" publication_date="2026-10-13T07:39Z"/>
+  <SNP_Trees complete="1" publication_date="2026-10-13T07:39Z"/>
+</PathogenGroupDescriptor>
