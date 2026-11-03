@@ -1,55 +1,16 @@
-# decisions.md — Audit trail of key methodological decisions
+# decisions.md
 
-Project: Africa AMR AST Audit (NCBI Pathogen Detection, Oct 2026 snapshots).
-Maintained by the author; entries are dated. Superseded decisions are kept
-below with their retraction note — nothing is silently rewritten.
-
-## 2026-10-21 — ESBL allele definition (principled, pre-specified)
-
-ESBL status of each AMR genotype allele is defined by the **NCBI Reference
-Gene Catalog** (the same source AMRFinderPlus itself uses), version
-`2026-08-07.1` (`data/external/amrfinderplus/ReferenceGeneCatalog.txt`):
-an allele counts as ESBL iff its catalog `product_name` contains
-"extended-spectrum" (e.g. blaCTX-M-15, blaSHV-12, blaSHV-2A).
-**blaSHV-28 is NOT ESBL** (catalog: "broad-spectrum class A beta-lactamase",
-subclass BETA-LACTAM). The definition was fixed before inspecting
-genotype-phenotype performance. The older broad rule ("numbered blaSHV
-except SHV-1/11") is kept only as a sensitivity analysis.
-
-## 2026-10-21 — Literature linkage categories (exactly 5)
-
-Each reviewed BioProject gets one of: `no_phenotypic_ast`, `summary_only`,
-`no_paper`, `prepub`, `paper_ast_not_in_ncbi`.
-
-## 2026-10-23 — PRJNA1322038 inverted S<->R calls
-
-The PD snapshot `PDG000000004.6359` (published 2026-10-13) carries S<->R
-inverted AST_phenotypes for PRJNA1322038 (95.2% of 3,282 isolate-drug calls;
-verified against the live NCBI Isolates Browser and BioSample pages on
-2026-10-23/24, which agree with each other). Decision: all PRJNA1322038 AST
-values used in the analysis come from **current BioSample XML** (post
-2026-10-13 correction), not from the inverted TSV snapshot. The inversion
-is reported as a finding, with the snapshot version stated.
-
-## 2026-11-02 — Carbapenemase definition (catalog re-run, Phase 16)
-
-Carbapenemase = catalog `subclass == CARBAPENEM`. This includes the OXA-48-like
-alleles **blaOXA-204** (n=9 Klebsiella, PRJNA1160997, Tunisia) and
-**blaOXA-244** (n=2 E. coli); 11 isolates changed gene status False -> True
-vs the legacy pattern list. The Phase 15 "zero change" claim was caused by a
-bug (`blaOXA-204`/`-244` mistakenly inside `is_carb_legacy`) and is retracted
-(see corrections_log.md).
-
-## 2026-11-02 — Geographic comparator
-
-Rest-of-world is split into **Non-Africa** and **Uncertain/Missing location**
-(shown separately and pooled), because 77,237 E. coli records (13.1%) lack a
-usable location label — a data-quality finding in its own right.
-
-## 2026-11-02 — Repository scope (private first)
-
-Repo goes public only after: the 63.75% fix, the ESBL catalog-rule re-run,
-the independent numbers check, and a final LICENSE decision. Raw 550 MB TSVs
-are never committed (GitHub 100 MB limit); download via NCBI FTP, see
-data/README.md. The manuscript draft itself stays out of the repo until
-publication.
+| Topic | Decision | Reason |
+|-------|----------|--------|
+| Data | NCBI Pathogen Detection PDG000000004.6359 (E. coli/Shigella) and PDG000000012.2549 (Klebsiella); metadata only | Public, versioned; raw SHA-256 recorded |
+| Freeze date | 5 Nov 2026 | After this only ledger-verified numbers |
+| Africa definition | 55 AU member states + Reunion and Mayotte (territories); "Swaziland" = Eswatini | Free-text geo_loc_name; manual audit of confusable labels |
+| AST availability | AST_phenotypes not empty / number_drugs_tested > 0 | NCBI FAQ: reflects antibiogram submitted to BioSample |
+| AST content | BioSample XML (fetched 23 Oct 2026) is the reference; TSV call kept as tsv_call | Inverted calls in one project in these releases |
+| ESBL genes | AMRFinderPlus catalog subclass CEPHALOSPORIN (release 2026-08-07.1) | Principled external source; changed after seeing results (see corrections log #7) |
+| Carbapenemase genes | Catalog subclass CARBAPENEM (acquired alleles), incl. OXA-204 and OXA-244 | Earlier list incomplete (corrections log #9) |
+| Intermediate (I) | Non-resistant in main analysis; resistant as sensitivity analysis | Standards differ (EUCAST vs CLSI) |
+| Literature review | 13 BioProjects (5 largest, 4 additional, 4 largest AST projects); purposive | Time limit; stated as limitation |
+| Target outlet | AWB Journal not chosen (no ISSN, DOAJ or published articles found); preprint after mentor feedback, then a journal | Journal checks 21 Oct 2026 |
+| Authorship | First author: Muhammad Azeem. Mentor role to be agreed | Discuss with professor |
+| AI use | Declared in the manuscript | Scripts by an AI coding assistant; planning and drafting with an AI assistant; all numbers checked by the author 
