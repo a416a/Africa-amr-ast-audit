@@ -17,3 +17,5 @@ Corrections made during the project. Dates are approximate (edit them).
 | 11 | ~2 Nov | Independent Africa filter gave 23,075 E. coli records | 15 records labelled "Swaziland" (Eswatini) in the raw file; pipeline counts them | 23,090 confirmed |
 
 Lesson: AI-generated summaries contained errors. Every reported number is traced to a CSV in numbers_ledger.csv and manuscript_numbers_check.csv.
+
+Freeze: 5 Nov 2026 — numbers frozen at freeze v1.0. Verified 6 Nov 2026 (python run_all.py --verify-only): manuscript_numbers_check.csv 57/57 EXACT_MATCH; numbers_ledger.csv 90 rows PASS.
